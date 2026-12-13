@@ -1034,6 +1034,11 @@ th{font-weight:700}
 <footer class="end"><p>Buon viaggio！祝蜜月愉快。</p><a href="#top">回到封面</a></footer>
 <a href="#top" id="totop" aria-label="回到頁首">↑<span>頁首</span></a>
 <script>{
+try{history.scrollRestoration='manual'}catch(e){}
+if(location.hash){history.replaceState(null,'',location.pathname+location.search)}
+scrollTo(0,0);
+const sm=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||a.id==='totop')return;const t=document.getElementById(a.getAttribute('href').slice(1));if(!t)return;e.preventDefault();t.scrollIntoView({behavior:sm()})});
 const b=document.getElementById('totop');
 const f=()=>b.classList.toggle('on',scrollY>700);
 addEventListener('scroll',f,{passive:true});f();
