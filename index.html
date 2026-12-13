@@ -1037,6 +1037,10 @@ th{font-weight:700}
 try{history.scrollRestoration='manual'}catch(e){}
 if(location.hash){history.replaceState(null,'',location.pathname+location.search)}
 scrollTo(0,0);
+let moved=false;addEventListener('wheel',()=>moved=true,{once:true,passive:true});addEventListener('touchstart',()=>moved=true,{once:true,passive:true});addEventListener('keydown',()=>moved=true,{once:true});
+const top0=()=>{if(!moved)scrollTo(0,0)};
+addEventListener('load',()=>{top0();setTimeout(top0,300)});addEventListener('pageshow',top0);
+if(document.fonts)document.fonts.ready.then(top0);
 const sm=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||a.id==='totop')return;const t=document.getElementById(a.getAttribute('href').slice(1));if(!t)return;e.preventDefault();t.scrollIntoView({behavior:sm()})});
 const b=document.getElementById('totop');
