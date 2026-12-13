@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>義大利蜜月旅遊書</title>
+<meta name="claude:search" content="一本按日排列的義大利旅遊電子書，涵蓋米蘭、佛羅倫斯、比薩與羅馬的景點。每個景點有歷史故事、必看作品與參觀路線、開放時間與票券提醒，附當地美食與實用義大利文。版面像一本可以在手機上翻閱的旅遊指南。">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700&display=swap">
+<style>:root{color-scheme:light dark;--bg:light-dark(#fff,#141414);--ink:light-dark(#1d1b19,#ece8e2);--mute:light-dark(#5e5a55,#aaa49c);--line:light-dark(#e4e0da,#2e2c29);--tint:light-dark(#f5f3f0,#1e1d1b);--mi:light-dark(#2c5a8a,#7fa8d6);--fi:light-dark(#b0432a,#e68a70);--ro:light-dark(#a8741c,#dcae5c);--c:var(--mi);--serif:"Noto Serif TC","Noto Serif CJK TC","Songti TC",serif;--sans:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.9 var(--sans);overflow-x:clip;-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:var(--serif);line-height:1.25;font-weight:700;text-align:start}
+b{font-weight:700}
+.scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:64px;scroll-behavior:smooth}
+img{display:block;width:100%;height:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* cover */
+.cover{position:relative;min-height:min(92vh,760px);display:grid;align-items:end;background:#1d1b19;color:#fff;overflow:hidden}
+.cover figure{position:absolute;inset:0;margin:0}
+.cover figure img{width:100%;height:100%;object-fit:cover;opacity:.82}
+.cover figcaption{display:none}
+.cover::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.78) 0%,rgba(0,0,0,.15) 55%,rgba(0,0,0,0) 100%)}
+.cover-text{position:relative;z-index:1;padding:32px max(20px,calc(50% - 360px)) 44px}
+.cover h1{font-size:clamp(38px,8vw,60px);margin:6px 0 10px;letter-spacing:.02em}
+.cover .kicker{margin:0;font-size:15px;opacity:.9}
+.cover .dates{margin:0;font-size:17px}
+.cover .sub{margin:14px 0 0;max-width:30em;opacity:.9;text-align:start}
+.cover-bands{position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,1fr)}
+.cover-bands i:nth-child(1){background:#2c5a8a}.cover-bands i:nth-child(2){background:#b0432a}.cover-bands i:nth-child(3){background:#a8741c}
+
+/* toc */
+.toc{position:sticky;top:0;z-index:5;display:flex;gap:4px;padding:8px max(12px,calc(50% - 380px));background:var(--bg);border-bottom:1px solid var(--line);white-space:nowrap}
+.toc a{color:var(--ink);text-decoration:none;font-size:14px;padding:8px 12px;border-radius:999px;background:var(--tint)}
+.toc a:hover,.toc a:focus-visible{background:var(--ink);color:var(--bg);outline:none}
+@media (max-width:900px){.toc{position:static}}
+
+/* reading column */
+.intro,.site,.dayhead>*{max-width:700px;margin-inline:auto}
+.intro{padding:28px 20px 8px}
+.intro h2{font-size:26px;margin:28px 0 12px}
+.route-map{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:0;margin:8px 0 18px;border-radius:10px;overflow:hidden}
+.route-map .stop{padding:14px 12px;color:#fff;text-align:start}
+.route-map .stop b{display:block;font-family:var(--serif);font-size:21px}
+.route-map .stop span{font-size:13px;line-height:1.5;display:block}
+.route-map .mi{background:#2c5a8a}.route-map .fi{background:#b0432a}.route-map .ro{background:#a8741c}
+.route-map .leg{display:grid;place-items:center;font-size:13px;color:var(--mute);background:var(--tint);padding:10px;text-align:center;line-height:1.4}
+.timeline{padding-left:1.2em}.timeline li{margin:6px 0}
+
+/* day */
+.day{border-top:1px solid var(--line)}
+.day[data-city=mi]{--c:var(--mi)}.day[data-city=fi]{--c:var(--fi)}.day[data-city=ro]{--c:var(--ro)}.extra{--c:var(--ink)}
+.dayhead{background:var(--c);color:#fff;padding:40px 20px 30px}
+:root[data-theme=dark] .dayhead,.dayhead{color:light-dark(#fff,#141414)}
+.dlabel{margin:0;font-size:15px;opacity:.92}
+.dayhead h2{font-size:clamp(28px,5.5vw,40px);margin:6px auto 18px}
+.flow{list-style:none;padding:0;margin:0 auto 14px;counter-reset:f}
+.flow li{position:relative;padding:4px 0 4px 34px;counter-increment:f;line-height:1.6;text-align:start}
+.flow li::before{content:counter(f);position:absolute;left:0;top:5px;width:24px;height:24px;border-radius:50%;border:1.5px solid currentColor;font-size:13px;display:grid;place-items:center}
+.note{font-size:15px;opacity:.95;border-top:1px solid color-mix(in srgb,currentColor 35%,transparent);padding-top:12px;margin-bottom:0}
+
+/* legs */
+.legs{margin:18px auto 0;background:color-mix(in srgb,currentColor 12%,transparent);border-radius:8px;padding:12px 16px}
+.legs summary{cursor:pointer;font-weight:700;font-size:15.5px;list-style:none;display:flex;justify-content:space-between;align-items:center;min-height:32px}
+.legs summary::-webkit-details-marker{display:none}
+.legs summary::after{content:"展開 ＋";font-weight:500;font-size:13.5px;opacity:.9}
+.legs[open] summary::after{content:"收起 －"}
+.legs summary:focus-visible{outline:2px solid currentColor;outline-offset:4px;border-radius:4px}
+.legs ol{margin-top:6px!important}
+.legs ol{list-style:none;margin:0;padding:0}
+.legs li{padding:8px 0;border-top:1px solid color-mix(in srgb,currentColor 25%,transparent);line-height:1.55;font-size:14.5px;text-align:start}
+.legs li:first-child{border-top:0}
+.legs li>b{display:block;font-size:15px}
+.legs .how{display:block;font-weight:500}
+.legs .det{display:block;opacity:.9}
+/* chips */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px auto 0}
+.chips a{color:inherit;text-decoration:none;font-size:14px;line-height:1.3;padding:8px 12px;border-radius:999px;border:1px solid color-mix(in srgb,currentColor 45%,transparent);min-height:36px;display:inline-flex;align-items:center}
+.chips a:hover,.chips a:focus-visible{background:color-mix(in srgb,currentColor 18%,transparent);outline:none}
+/* back to top */
+#totop{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:9;width:56px;height:56px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;align-content:center;text-decoration:none;font:700 20px/1 var(--sans);box-shadow:0 4px 14px rgba(0,0,0,.25);opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .2s,transform .2s}
+#totop span{font-size:11px;font-weight:500;margin-top:2px}
+#totop.on{opacity:1;pointer-events:auto;transform:none}
+#totop:focus-visible{outline:3px solid var(--mi);outline-offset:3px}
+/* site */
+.site{padding:34px 20px 10px}
+.site+.site{border-top:1px solid var(--line)}
+.site h3{font-size:clamp(25px,4.6vw,32px);margin:14px 0 4px;color:var(--c)}
+.site h3 .it{display:block;font-family:var(--sans);font-weight:400;font-size:15px;color:var(--mute);margin-top:4px;font-style:italic}
+.lede{font-size:17.5px;font-weight:500;margin:10px 0 16px;text-align:start}
+.site h4{font-family:var(--serif);font-size:19px;margin:26px 0 6px;padding-left:12px;border-left:3px solid var(--c);text-align:start}
+.site p{margin:14px 0}
+.ph{margin:0 0 6px}
+.ph img{border-radius:6px;max-height:520px;object-fit:cover}
+.ph figcaption{font-size:13px;color:var(--mute);margin-top:6px;line-height:1.5;text-align:start}
+.ph .cr{display:block;font-size:12px;opacity:.85}
+.info{display:grid;gap:0;margin:14px 0 4px;background:var(--tint);border-radius:8px;padding:6px 16px}
+.info div{display:grid;grid-template-columns:5.5em 1fr;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
+.info div:last-child{border:0}
+.info dt{font-weight:700;color:var(--c)}.info dd{margin:0;text-align:start}
+.route{padding:0;list-style:none;counter-reset:r;margin:8px 0}
+.route>li{position:relative;padding-left:40px;margin:18px 0;counter-increment:r}
+.route>li::before{content:counter(r);position:absolute;left:0;top:2px;width:28px;height:28px;border-radius:50%;background:var(--c);color:var(--bg);font:700 14px/28px var(--sans);text-align:center}
+.route>li>b:first-child{color:var(--c)}
+.tip{background:var(--tint);border-radius:8px;padding:12px 16px;font-size:15px;text-align:start}
+.tip::before{content:"小提醒　";font-weight:700;color:var(--c)}
+.extra .site h3{color:var(--ink)}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0}
+th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:start}
+th{font-weight:700}
+.credits{font-size:13px;color:var(--mute)}
+.credits h3{font-size:20px}
+.credits li{margin:4px 0;overflow-wrap:anywhere}.credits a{color:inherit}
+.end{text-align:center;padding:40px 20px 60px;font-family:var(--serif);font-size:20px}
+.end a{font-family:var(--sans);font-size:14px;color:var(--mute)}
+@media screen and (max-width:600px){body{font-size:17px}.site{padding-inline:18px}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:5.5em;margin-inline-start:-6em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+
+/* print / PDF */
+@page{size:A5;margin:13mm 12mm 14mm}
+@page:first{margin:0}
+@media print{
+ :root{color-scheme:light}
+ body{font-size:10.2pt;line-height:1.75}
+ .toc,.end a,#totop{display:none}
+ .legs summary::after{content:none}
+ .cover{min-height:0;height:210mm;break-after:page}
+ .cover-text{padding:0 12mm 16mm}
+ .intro{padding:0}
+ .day{border:0;break-before:page}
+ .dayhead{padding:9mm 7mm 6mm;border-radius:3mm}
+ .dayhead h2{font-size:21pt;margin:2mm 0 4mm}
+ .site{padding:6mm 0 2mm}
+ .site h3{font-size:17pt}
+ .site h4{font-size:12.5pt;break-after:avoid}
+ .lede{font-size:11pt}
+ .ph img{max-height:62mm;border-radius:2mm}
+ .ph{break-after:avoid}
+ .ph,.info,.tip,.route>li,.flow li,.route-map,.legs li{break-inside:avoid}
+ .legs li{font-size:9pt;padding:1.5mm 0}
+ h3{break-after:avoid}
+ .extra{break-before:page}
+ .end{break-before:avoid;padding:10mm 0}
+ table{font-size:9.5pt}
+}
+</style>
+</head>
+<body>
+<header class="cover" id="top">
+<figure class="ph cover-ph"><img src="img/cover.jpg" alt="從米開朗基羅廣場看佛羅倫斯的黃昏"><figcaption>從米開朗基羅廣場看佛羅倫斯的黃昏<span class="cr">Diego Delso，CC BY-SA 4.0，Wikimedia Commons</span></figcaption></figure>
+<div class="cover-text">
+<p class="kicker">米蘭 · 佛羅倫斯 · 比薩 · 羅馬</p>
+<h1>義大利蜜月旅遊書</h1>
+<p class="dates">2026/12/24 – 2027/1/3 · 9 天 8 夜</p>
+<p class="sub">照每天的行程，一站一站介紹：看什麼、為什麼重要、怎麼走最順。</p>
+</div>
+</header>
+
+<nav class="toc scroll" aria-label="章節">
+<a href="#d1225">12/25 米蘭</a><a href="#d1226">12/26 米蘭</a><a href="#d1227">12/27 佛羅倫斯</a><a href="#d1228">12/28 比薩＋佛羅倫斯</a><a href="#d1229">12/29 佛羅倫斯→羅馬</a><a href="#d1230">12/30 梵蒂岡</a><a href="#d1231">12/31 古羅馬</a><a href="#d0101">1/1 羅馬→米蘭</a><a href="#extra">吃什麼＋實用義大利文</a>
+</nav>
+
+<section class="intro">
+<h2>這趟旅程的路線</h2>
+<div class="route-map" role="img" aria-label="米蘭 2 晚、佛羅倫斯 2 晚、羅馬 3 晚、米蘭 1 晚">
+<div class="stop mi"><b>米蘭</b><span>12/25–26 · 2 晚</span></div>
+<div class="leg">高鐵 1 小時 56 分</div>
+<div class="stop fi"><b>佛羅倫斯</b><span>12/27–28 · 2 晚<br>含比薩半日</span></div>
+<div class="leg">高鐵 1 小時 37 分</div>
+<div class="stop ro"><b>羅馬</b><span>12/29–31 · 3 晚<br>含梵蒂岡、跨年</span></div>
+<div class="leg">Italo 3 小時 16 分</div>
+<div class="stop mi"><b>米蘭</b><span>1/1 · 1 晚</span></div>
+</div>
+<h2>一條線讀懂這趟旅程</h2>
+<p>這趟走的三座城市，剛好串起義大利兩千年的故事，倒著走一遍：</p>
+<ol class="timeline">
+<li><b>古羅馬（西元前 8 世紀–西元 5 世紀）</b>：帕拉提諾山上的建城傳說、競技場、古羅馬廣場、萬神殿。羅馬篇。</li>
+<li><b>中世紀城邦（11–14 世紀）</b>：比薩靠海上貿易致富蓋起奇蹟廣場；佛羅倫斯蓋起大教堂和舊宮；米蘭開始蓋主教座堂。</li>
+<li><b>文藝復興（15–16 世紀）</b>：麥第奇家族讓佛羅倫斯成為藝術中心，布魯內萊斯基、波提切利、達文西、米開朗基羅、拉斐爾輪番登場，最後在教宗的羅馬達到頂點：西斯廷禮拜堂與聖彼得大教堂。</li>
+<li><b>巴洛克（17 世紀）</b>：貝尼尼把羅馬變成一座劇場，納沃納廣場、聖彼得廣場、天使橋。</li>
+<li><b>義大利統一（19 世紀）</b>：米蘭的艾曼紐二世迴廊、斯卡拉歌劇院的威爾第，佛羅倫斯短暫當過首都，最後定都羅馬。</li>
+</ol>
+<p>這趟會一路遇到同一批人：<b>米開朗基羅</b>（米蘭的最後一件作品、佛羅倫斯的大衛複製品與麥第奇墓、羅馬的聖殤與西斯廷）、<b>麥第奇家族</b>（佛羅倫斯的主人，又出了兩位委託米開朗基羅的教宗）、<b>維托里奧・艾曼紐二世</b>（米蘭廣場上的騎馬像、萬神殿裡的墓、羅馬的白色紀念堂）。書裡遇到他們時會互相提示。</p>
+<h2>每一站的寫法</h2>
+<p>每個景點分成三部分：<b>歷史與故事</b>（為什麼重要、有什麼八卦）、<b>必看與參觀路線</b>（照實際行走順序排）、<b>實用資訊</b>（時間、票、廁所）。門票狀態和開放時間依 2026 年 12 月中查到的資料整理，節日前後可能變動，出發前一天看官網最準。</p>
+</section>
+<section class="day" id="d1225" data-city="mi">
+<header class="dayhead">
+<p class="dlabel">第 1 天 · 12/25（五）聖誕節 · 米蘭</p>
+<h2>落地米蘭，聖誕節的主教座堂廣場</h2>
+<ol class="flow">
+<li><b>06:50</b> 馬爾彭薩落地，入境抓 1–2 小時</li>
+<li>Malpensa Express 到中央車站，Just Hotel 寄行李</li>
+<li>M3 黃線 4 站到 Duomo：廣場聖誕樹、艾曼紐二世迴廊、Rinascente、布雷拉</li>
+<li>下午回飯店補眠（14:00 起可入住）</li>
+<li><b>19:00</b> 聖誕晚餐 Lobster & More（地鐵 19:30 收，回程走路或叫車）</li>
+</ol>
+<p class="note">今天是一年中米蘭最安靜的一天：主教座堂只開放彌撒、博物館與多數商店都休息。把今天當成「先用眼睛認識城市」的一天，真正進主教座堂和登頂留給明天。</p>
+<details class="legs"><summary>怎麼移動（8 段）</summary><ol><li><b>馬爾彭薩 T1 → 米蘭中央車站</b><span class="how">Malpensa Express　約 51 分</span><span class="det">往機場地下樓層月台。每小時兩班到 Centrale、兩班到 Cadorna，<b>一定要上終點寫 Milano Centrale 的車</b>；單程 €15</span></li><li><b>中央車站 → Just Hotel</b><span class="how">步行　約 5 分</span><span class="det">飯店在車站東側的 Via Napo Torriani</span></li><li><b>中央車站 → 主教座堂廣場</b><span class="how">地鐵 M3 黃線　4 站，約 8 分</span><span class="det">Centrale FS 上車、Duomo 下車；進站出站都要刷卡</span></li><li><b>主教座堂廣場 → 迴廊 → Rinascente</b><span class="how">步行　各 1–3 分</span><span class="det">三個點都在廣場邊</span></li><li><b>Rinascente → 布雷拉</b><span class="how">步行　約 15 分</span><span class="det">穿過迴廊到斯卡拉廣場，沿 Via Verdi、Via Brera 往北</span></li><li><b>布雷拉 → 飯店補眠</b><span class="how">地鐵 M2 綠線　約 10 分</span><span class="det">Lanza 或 Moscova 站上車，往 Centrale 方向</span></li><li><b>飯店 → Lobster & More</b><span class="how">地鐵 M2 綠線　3 站＋走 5 分</span><span class="det">Centrale 上車、Moscova 下車；地鐵 19:30 收班，18:40 前出門</span></li><li><b>餐廳 → 飯店</b><span class="how">步行或計程車　走約 25–30 分</span><span class="det">地鐵已停駛；叫車用 FreeNow</span></li></ol></details>
+<nav class="chips" aria-label="今天的景點"><a href="#piazza-duomo">主教座堂廣場</a><a href="#galleria">艾曼紐二世迴廊</a><a href="#rinascente">文藝復興百貨</a><a href="#brera">布雷拉區</a></nav></header>
+
+<article class="site" id="piazza-duomo">
+<figure class="ph"><img src="img/mi_piazza.jpg" alt="米蘭主教座堂廣場的聖誕樹"><figcaption>米蘭主教座堂廣場的聖誕樹<span class="cr">Andr€a，CC BY-SA 4.0，Wikimedia Commons</span></figcaption></figure>
+<h3>主教座堂廣場 <span class="it">Piazza del Duomo</span></h3>
+<p class="lede">米蘭的客廳。教堂正面、迴廊拱門、王宮立面三面圍出一個長方形廣場，十二月中央會立一棵大聖誕樹。</p>
+<h4>歷史與故事</h4>
+<p>今天看到的廣場其實是 19 世紀末才「清」出來的。中世紀時主教座堂前擠滿了民宅與小店，義大利統一後，米蘭市政府請建築師朱塞佩・門哥尼（Giuseppe Mengoni）重新規劃：拆掉大片舊街區，拉出開闊的廣場，北側再蓋一條玻璃屋頂的拱廊，也就是隔壁的艾曼紐二世迴廊。</p>
+<p>廣場中央騎馬的銅像是義大利統一後的第一位國王維托里奧・艾曼紐二世（Vittorio Emanuele II）。他面向教堂，基座的浮雕描繪 1859 年法薩聯軍進入米蘭的場景，那一年米蘭脫離奧地利統治。</p>
+<h4>怎麼逛</h4>
+<ol class="route">
+<li><b>先站遠一點看正面。</b>走到騎馬銅像後方，才能把整片白色立面和最高尖塔上的金色聖母像一起收進眼裡，這是拍全景的位置。</li>
+<li><b>看正門的銅門。</b>五道大門都是青銅門，中央那扇刻滿聖母一生的故事，是 20 世紀初的作品；靠近看，浮雕下緣被無數手摸得發亮。</li>
+<li><b>聖誕樹與聖誕市集。</b>廣場上的大樹每年由不同品牌贊助布置；教堂兩側往年會有小型聖誕市集木屋，12/25 當天多半休息。</li>
+<li><b>右手邊的王宮（Palazzo Reale）</b>是過去米蘭公爵與奧地利總督的宮殿，現在常辦大型特展，12/25 下午有時會開放，有興趣可現場看看看板。</li>
+</ol>
+<p class="tip">廣場是扒手熱區，「送你手環」「餵鴿子玉米」的人一律不理，背包背前面。</p>
+</article>
+
+<article class="site" id="galleria">
+<figure class="ph"><img src="img/mi_galleria.jpg" alt="艾曼紐二世迴廊的玻璃圓頂"><figcaption>艾曼紐二世迴廊的玻璃圓頂<span class="cr">Sdkb，CC BY-SA 4.0，Wikimedia Commons</span></figcaption></figure>
+<h3>艾曼紐二世迴廊 <span class="it">Galleria Vittorio Emanuele II</span></h3>
+<p class="lede">世界最古老的購物商場之一，十字形的玻璃屋頂街道，連接主教座堂廣場與斯卡拉廣場。</p>
+<h4>歷史與故事</h4>
+<p>迴廊 1865 年動工、1877 年完工，是新統一的義大利向世界展示現代化的作品：鑄鐵骨架、玻璃天頂，在當時是最先進的建築技術。中央八角形大廳上方的玻璃圓頂高約 47 公尺。設計師門哥尼卻沒能看到落成，他在開幕前一天從工地鷹架上摔落身亡，至今仍有人說他是被自己的作品「留下來」了。</p>
+<p>這裡被米蘭人暱稱為「米蘭的客廳」（il salotto di Milano）。1913 年開幕的 Prada 第一家店就在迴廊裡；街角的 Camparino 酒吧從 1915 年起營業，是喝一杯 Campari 苦酒的經典地點。</p>
+<h4>必看</h4>
+<ol class="route">
+<li><b>八角大廳地板的四個徽章。</b>分別是米蘭（白底紅十字）、杜林（公牛）、佛羅倫斯（百合）和羅馬（母狼），代表統一時的幾座首都城市。</li>
+<li><b>踩公牛轉圈。</b>杜林徽章裡公牛的「重要部位」已經被踩出一個凹洞：傳說用右腳跟踩在上面，順時針轉三圈，就會再回到米蘭。排隊轉圈的人很多，看了就懂。</li>
+<li><b>抬頭看圓頂下的壁畫</b>：四面半月形牆上畫著歐、亞、非、美四大洲，晚上打燈時最美。</li>
+</ol>
+</article>
+
+<article class="site" id="rinascente">
+
+<h3>文藝復興百貨 <span class="it">Rinascente Milano</span></h3>
+<p class="lede">主教座堂旁的老牌百貨。重點不在購物，而在 7 樓美食街窗外，伸手就碰得到似的教堂尖塔。</p>
+<h4>歷史與故事</h4>
+<p>百貨的前身是 19 世紀的布料店，1917 年由詩人鄧南遮（Gabriele D'Annunzio）取名為「La Rinascente」，意思是「重生」。1918 年開幕不久就遭大火燒毀，重建後真的「重生」，名字從此一語成讖。</p>
+<h4>怎麼逛</h4>
+<ol class="route">
+<li><b>直上 7 樓。</b>Via Santa Radegonda 側門有電梯直達美食樓層，窗外就是主教座堂屋頂的大理石尖塔與雕像，近到可以看清楚雕像的臉。</li>
+<li><b>7 樓有免費廁所</b>，是這一帶最乾淨好找的一間。</li>
+</ol>
+<p class="tip">往年 12/25 百貨休息，出發前看官網；沒開就把這站挪到 12/26 傍晚。</p>
+</article>
+
+<article class="site" id="brera">
+<figure class="ph"><img src="img/mi_brera.jpg" alt="布雷拉區的 Via Fiori Chiari"><figcaption>布雷拉區的 Via Fiori Chiari<span class="cr">FlavMi，CC BY-SA 3.0，Wikimedia Commons</span></figcaption></figure>
+<h3>布雷拉區 <span class="it">Brera</span></h3>
+<p class="lede">從斯卡拉廣場往北走 10 分鐘，石板巷、畫廊和小酒館，米蘭最有「老城味道」的街區。</p>
+<h4>歷史與故事</h4>
+<p>布雷拉在 19、20 世紀是藝術家與學生聚集的地方，因為這裡有布雷拉美術學院與布雷拉美術館（Pinacoteca di Brera）。美術館收藏了曼帖那的《哀悼基督》、拉斐爾的《聖母的婚禮》、海耶茲的《吻》等名作，可惜 12/25 休館。今天就單純散步：Via Brera、Via Fiori Chiari、Via Madonnina 這幾條小巷最好看。</p>
+<p class="tip">晚餐的 Lobster & More 就在布雷拉附近的 Via Palermo 20，下午若回飯店補眠，傍晚可以直接搭 M2 綠線到 Moscova 站，地鐵 19:30 前都還有車。</p>
+</article>
+</section>
+
+<section class="day" id="d1226" data-city="mi">
+<header class="dayhead">
+<p class="dlabel">第 2 天 · 12/26（六）聖斯德望日 · 米蘭</p>
+<h2>主教座堂登頂、歌劇院與城堡</h2>
+<ol class="flow">
+<li><b>11:00</b> 主教座堂＋屋頂平台（票已買）</li>
+<li>步行 3 分鐘：斯卡拉歌劇院</li>
+<li>步行 15 分鐘或 M1 紅線：斯福爾扎城堡，看米開朗基羅最後的作品</li>
+<li>傍晚 M2 到 Porta Genova：運河區散步、晚餐</li>
+</ol>
+<p class="note">12/26 是義大利的國定假日（Santo Stefano），景點多半照常開，商店不一定。前一天晚上再看一次各館官網。</p>
+<details class="legs"><summary>怎麼移動（5 段）</summary><ol><li><b>飯店 → 主教座堂</b><span class="how">地鐵 M3 黃線　4 站</span><span class="det">Centrale FS → Duomo；11:00 入場，10:30 出門</span></li><li><b>主教座堂 → 斯卡拉歌劇院</b><span class="how">步行　約 3 分</span><span class="det">穿過艾曼紐二世迴廊，出口就是斯卡拉廣場</span></li><li><b>斯卡拉 → 斯福爾扎城堡</b><span class="how">步行　約 15 分</span><span class="det">經 Cordusio 沿 Via Dante 直走，盡頭就是城堡正門</span></li><li><b>城堡 → 運河區</b><span class="how">地鐵 M2 綠線　2 站，約 5 分</span><span class="det">城堡旁的 Cadorna 站上車，往 Abbiategrasso／Assago 方向，Porta Genova 下車</span></li><li><b>運河區 → 飯店</b><span class="how">地鐵 M2 綠線　直達，約 20 分</span><span class="det">Porta Genova 上車往 Gessate／Cologno 方向，Centrale 下車</span></li></ol></details>
+<nav class="chips" aria-label="今天的景點"><a href="#duomo-mi">米蘭主教座堂</a><a href="#scala">斯卡拉歌劇院</a><a href="#castello">斯福爾扎城堡</a><a href="#navigli">運河區</a></nav></header>
+
+<article class="site big" id="duomo-mi">
+<figure class="ph"><img src="img/mi_duomo.jpg" alt="主教座堂屋頂平台，在尖塔之間散步"><figcaption>主教座堂屋頂平台，在尖塔之間散步<span class="cr">Dimitris Kamaras from Athens, Greece，CC BY 2.0，Wikimedia Commons</span></figcaption></figure>
+<h3>米蘭主教座堂 <span class="it">Duomo di Milano · Cattedrale di Santa Maria Nascente</span></h3>
+<p class="lede">歐洲最大的哥德式教堂之一，花了將近六百年才蓋完。外牆有超過三千座雕像、一百多根尖塔，屋頂可以走上去，在尖塔之間散步。</p>
+<dl class="info">
+<div><dt>預約</dt><dd>12/26 11:00–11:30，主教座堂＋登頂（已買）</dd></div>
+<div><dt>服裝</dt><dd>要遮肩膀和膝蓋；安檢會擋大背包</dd></div>
+<div><dt>建議時間</dt><dd>教堂內 45 分鐘＋屋頂 45 分鐘</dd></div>
+</dl>
+<h4>歷史與故事</h4>
+<p>1386 年，米蘭領主吉安・加萊亞佐・維斯康提（Gian Galeazzo Visconti）下令興建這座教堂。他想要一座能和北方法國、德國哥德式大教堂比肩的建築，於是從阿爾卑斯山另一頭請來工匠，又從馬焦雷湖畔的坎多利亞（Candoglia）採石場運來帶淡粉紅紋路的白色大理石，這種石頭至今仍是教堂唯一指定的建材。</p>
+<p>石頭怎麼運到米蘭？靠運河。大理石從湖區順水路一路漂進城裡的運河碼頭，船上的石塊會標上「AUF」（拉丁文 ad usum fabricae，「供教堂工程使用」），可以免繳關稅。米蘭方言裡「a ufo」至今還有「白吃白拿、不用付錢」的意思，據說就是從這裡來的。今天晚上去的運河區，就是當年的運石路線。</p>
+<p>工程拖得極久。教堂正面直到 1805 年才在拿破崙的命令下趕工完成，因為他要在這裡加冕為義大利國王；最後一扇青銅大門更是 1965 年才裝上。負責管理工程的「大教堂營造工會」（Veneranda Fabbrica del Duomo）1387 年成立，到今天仍在運作，持續替這座教堂更換風化的石材。米蘭人說一件事永遠做不完，就說它「像 Duomo 的工程一樣」。</p>
+<p>最高尖塔頂端那尊鍍金的小聖母像「Madonnina」1774 年安上，約 4 公尺高，是米蘭的守護象徵。過去有個不成文的規定：城裡任何建築都不能比她高。1958 年皮瑞里大樓（Pirelli Tower）超過她的高度時，就在樓頂放了一尊小複製品「讓聖母還是最高」，後來的新摩天大樓也延續了這個傳統。</p>
+<h4>必看與參觀路線</h4>
+<ol class="route">
+<li><b>先進教堂，再上屋頂。</b>進門後先讓眼睛適應昏暗，五條中殿被 52 根巨柱撐起，柱頭上不是一般的葉片裝飾，而是一圈圈小雕像。</li>
+<li><b>地板上的子午線。</b>入口附近的地板上有一條嵌入的金屬線和黃道十二宮標記，是 1786 年天文學家做的日晷：正午時陽光從南牆上的小孔射入，落在線上，當時用來校正城市的時鐘。</li>
+<li><b>巨大的彩繪玻璃窗。</b>沿右側走，整排窗戶講述舊約與新約故事，有些是 15 世紀的原件。晴天上午光線最好。</li>
+<li><b>剝皮的聖巴多羅買（San Bartolomeo Scorticato）。</b>右側耳堂的這尊雕像是 1562 年馬可・達格拉特（Marco d'Agrate）的作品：殉道的聖人被活生生剝皮，他把自己的皮像披肩一樣搭在肩上。肌肉與血管刻得像解剖圖，醫學背景的人看了會特別有感。</li>
+<li><b>主祭壇上方的紅燈。</b>抬頭看祭壇上方高處的拱頂，有一盞小紅燈，標示存放「聖釘」（據信是釘死耶穌的釘子之一）的位置，每年九月才會用升降機把它取下來。</li>
+<li><b>特里武爾齊奧燭台（Candelabro Trivulzio）。</b>左側耳堂一座近 5 公尺高的青銅七枝燭台，盤根錯節的枝葉裡藏著怪獸與人物，是中世紀金工的傑作。</li>
+<li><b>上屋頂。</b>出教堂後依指示走到登頂入口。屋頂平台是這趟米蘭的高潮：你會在大理石尖塔和飛扶壁之間散步，每根尖塔頂端都站著一尊聖人。天氣好時可以看到北方雪白的阿爾卑斯山。最高處的金色聖母就在頭頂上方。</li>
+</ol>
+<p class="tip">登頂是戶外，十二月屋頂風大、石面可能結霜濕滑，手套、毛帽帶上，鞋子要防滑。</p>
+</article>
+
+<article class="site" id="scala">
+<figure class="ph"><img src="img/mi_scala.jpg" alt="斯卡拉歌劇院正面"><figcaption>斯卡拉歌劇院正面<span class="cr">Phyrexian，CC BY-SA 4.0，Wikimedia Commons</span></figcaption></figure>
+<h3>斯卡拉歌劇院 <span class="it">Teatro alla Scala</span></h3>
+<p class="lede">外觀樸素得讓人意外，卻是歌劇世界的聖地。威爾第、普契尼的許多名作都在這裡首演。</p>
+<h4>歷史與故事</h4>
+<p>1776 年，米蘭原本的宮廷劇院被大火燒毀。統治米蘭的奧地利女皇瑪麗亞・特蕾莎下令重建，新劇院蓋在拆除的「斯卡拉聖母教堂」（Santa Maria alla Scala）原址上，名字也就跟著叫「斯卡拉」。建築師朱塞佩・皮耶馬里尼（Giuseppe Piermarini）刻意讓外觀簡潔，把所有華麗都留在裡面：馬蹄形的觀眾廳，六層包廂環繞，紅色天鵝絨配金色裝飾。1778 年開幕。</p>
+<p>19 世紀是斯卡拉的黃金年代。1842 年威爾第的《納布果》在這裡首演，劇中合唱〈飛吧，思想，乘著金色翅膀〉被當時受奧地利統治的義大利人視為渴望自由的心聲；他晚年的《奧泰羅》《法斯塔夫》也在這裡首演。普契尼的《蝴蝶夫人》1904 年首演卻慘遭噓聲；遺作《杜蘭朵》1926 年首演時，指揮托斯卡尼尼演到普契尼過世前寫到的最後一段便放下指揮棒，轉身對觀眾說：「大師寫到這裡為止。」</p>
+<p>二戰時劇院被炸毀，1946 年重建後由托斯卡尼尼指揮重新開幕。每年 12 月 7 日（米蘭守護聖人聖安博日）是新樂季首演夜，是米蘭最隆重的社交場合，你們抵達時樂季才剛開始。</p>
+<h4>怎麼看</h4>
+<ol class="route">
+<li><b>外觀與廣場。</b>劇院前的斯卡拉廣場中央是達文西和他四位學生的紀念像，對面的宮殿是米蘭市政廳（Palazzo Marino）。</li>
+<li><b>劇院博物館（Museo Teatrale alla Scala）。</b>入口在劇院左側。館內收藏樂器、手稿、服裝，最值得的是可以走進一個包廂往下看觀眾廳（若當天有排練或演出準備則不開放）。12/26 是否開放、幾點開，前一天看官網確認。</li>
+</ol>
+</article>
+
+<article class="site big" id="castello">
+<figure class="ph"><img src="img/mi_castello.jpg" alt="斯福爾扎城堡的菲拉雷特塔"><figcaption>斯福爾扎城堡的菲拉雷特塔<span class="cr">Julian Lupyan，CC0，Wikimedia Commons</span></figcaption></figure>
+<h3>斯福爾扎城堡 <span class="it">Castello Sforzesco</span></h3>
+<p class="lede">米蘭公爵的紅磚城堡，現在是一整群市立博物館。重點是米開朗基羅臨終前還在雕刻的《隆達尼尼聖殤》。</p>
+<dl class="info">
+<div><dt>門票</dt><dd>博物館聯票現場買（票價以現場為準）；中庭免費</dd></div>
+<div><dt>開放</dt><dd>博物館週二到週日，約 9:00–17:30；中庭較早開</dd></div>
+<div><dt>注意</dt><dd>達文西的「木板廳」（Sala delle Asse）目前修復中，不開放</dd></div>
+</dl>
+<h4>歷史與故事</h4>
+<p>城堡最早是 14 世紀維斯康提家族蓋的防禦堡壘。維斯康提家絕嗣後，傭兵隊長法蘭切斯科・斯福爾扎（Francesco Sforza）1450 年奪得米蘭，把城堡重建成公爵宮殿。到了他兒子「摩爾人」盧多維科（Ludovico il Moro）的時代，宮廷聘請了達文西與建築師布拉曼特，達文西在米蘭待了將近二十年，《最後的晚餐》也是這段時間的作品。</p>
+<p>正面那座高聳的鐘塔叫「菲拉雷特塔」（Torre del Filarete），原本的塔在 1521 年因為存放的火藥爆炸而倒塌，今天看到的是 1905 年建築師貝爾特拉米依據古畫重建的。拿破崙時期城堡差點被拆，統一後才轉型為博物館。</p>
+<h4>必看與參觀路線</h4>
+<ol class="route">
+<li><b>穿過菲拉雷特塔進入閱兵場（Piazza d'Armi）。</b>這個大中庭免費，可以先感受城堡的尺度。</li>
+<li><b>隆達尼尼聖殤博物館（Museo Pietà Rondanini）。</b>位於中庭旁的「西班牙醫院」舊建築，整個空間只為一件作品而設。這是米開朗基羅最後的雕塑：他從 70 多歲開始刻，一刻再刻、推翻重來，直到 1564 年去世前幾天還在工作。聖母從背後扶著死去的耶穌，兩個人的身體幾乎融成一根直立的石柱，有些部分精細打磨、有些只留下鑿痕，旁邊還留著一隻屬於前一個版本的手臂。把它和 12/30 在羅馬聖彼得大教堂會看到的、他 24 歲時完成的那尊完美《聖殤》放在一起想，像是一個人的一生從開頭走到結尾。</li>
+<li><b>古代藝術博物館。</b>維斯康提家族的騎馬墓像、米蘭的古城門浮雕。</li>
+<li><b>繪畫館（Pinacoteca）。</b>曼帖那、貝里尼等文藝復興畫家，以及卡納雷托的威尼斯風景。</li>
+<li><b>從城堡後門出去</b>就是森皮奧內公園（Parco Sempione），一直走到底是仿凱旋門的「和平拱門」（Arco della Pace）。冬天傍晚天色暗得早，看時間決定要不要走。</li>
+</ol>
+<p class="tip">Rocchetta 中庭有免費廁所（約 09:00–17:15）。</p>
+</article>
+
+<article class="site" id="navigli">
+<figure class="ph"><img src="img/mi_navigli.jpg" alt="大運河畔的步道"><figcaption>大運河畔的步道<span class="cr">Gerda Arendt，CC0，Wikimedia Commons</span></figcaption></figure>
+<h3>運河區 <span class="it">Navigli</span></h3>
+<p class="lede">米蘭不靠海、不靠大河，卻曾經是一座運河城市。今天剩下的兩條運河兩岸都是餐廳和酒吧，是米蘭人晚上喝 aperitivo 的地方。</p>
+<h4>歷史與故事</h4>
+<p>米蘭從 12 世紀開始挖運河，把城市和提契諾河、阿達河連起來，運送貨物、灌溉田地。主教座堂的大理石就是這樣運進城的（見上一篇的「AUF」故事）。達文西在米蘭時也研究過運河的水閘，改良了讓船隻在不同水位間通行的閘門設計。</p>
+<p>20 世紀汽車普及後，市區的運河大多被填平成馬路，只剩下西南方的大運河（Naviglio Grande）和帕維亞運河（Naviglio Pavese），交會在達森納碼頭（Darsena）。</p>
+<h4>怎麼逛</h4>
+<ol class="route">
+<li><b>M2 綠線 Porta Genova 站下車</b>，走 5 分鐘就到大運河。</li>
+<li><b>洗衣婦巷（Vicolo dei Lavandai）。</b>沿大運河北岸走不遠，右手邊一條小巷保留著當年婦女跪著洗衣的石槽和木頂棚，是運河區最上鏡的角落。</li>
+<li><b>Aperitivo。</b>傍晚 6–9 點，點一杯飲料（例如 Aperol Spritz 或米蘭發明的 Negroni Sbagliato），很多店會附上一盤小點心，甚至吃到飽的自助餐。這是米蘭人下班的儀式。</li>
+<li><b>運河兩岸晚上很熱鬧</b>，冬天水氣重會起霧，橋上拍倒影很有味道。</li>
+</ol>
+<p class="tip">晚餐還沒訂：運河區的餐廳多，但假日晚上熱門店會滿，前一天用 TheFork 訂。</p>
+</article>
+</section>
+<section class="day" id="d1227" data-city="fi">
+<header class="dayhead">
+<p class="dlabel">第 3 天 · 12/27（日）· 米蘭 → 佛羅倫斯</p>
+<h2>文藝復興的搖籃：圓頂、老橋、烏菲茲</h2>
+<ol class="flow">
+<li>早上米蘭咖啡廳，回飯店拿行李（12:00 前退房）</li>
+<li><b>11:39–13:35</b> 高鐵到佛羅倫斯新聖母車站</li>
+<li>Residenza Martin 寄行李（15:00 才能入住）→ 中央市場 2 樓午餐</li>
+<li>花之聖母大教堂外觀 → 領主廣場 → 老橋</li>
+<li><b>16:00</b> 烏菲茲美術館（票已買）</li>
+<li><b>19:30</b> 晚餐 Trattoria Zà Zà（就在中央市場旁）</li>
+</ol>
+<p class="note">佛羅倫斯舊城很小，從車站走到老橋只要 20 分鐘，今天全程步行。日落約 16:40，大教堂和老橋排在烏菲茲之前，趁天還亮看。</p>
+<details class="legs"><summary>怎麼移動（8 段）</summary><ol><li><b>飯店 → 米蘭中央車站</b><span class="how">步行　約 5 分</span><span class="det">高鐵 11:39 發車，11:15 前到站看看板找月台</span></li><li><b>米蘭中央 → 佛羅倫斯新聖母車站</b><span class="how">高鐵　1 小時 56 分</span><span class="det">11:39–13:35（已買）</span></li><li><b>新聖母車站 → Residenza Martin</b><span class="how">步行　約 7 分</span><span class="det">Via dell'Ariento 33，中央市場旁</span></li><li><b>住處 → 中央市場</b><span class="how">步行　1 分</span><span class="det">就在隔壁</span></li><li><b>中央市場 → 花之聖母大教堂</b><span class="how">步行　約 8 分</span><span class="det">沿 Borgo San Lorenzo 往南</span></li><li><b>大教堂 → 領主廣場 → 老橋</b><span class="how">步行　約 10 分</span><span class="det">沿 Via dei Calzaiuoli 直走，經過領主廣場</span></li><li><b>老橋 → 烏菲茲</b><span class="how">步行　約 2 分</span><span class="det">入口在烏菲茲長廊中庭（Piazzale degli Uffizi）</span></li><li><b>烏菲茲 → Trattoria Zà Zà</b><span class="how">步行　約 15 分</span><span class="det">餐廳在中央市場旁，順路回住處</span></li></ol></details>
+<nav class="chips" aria-label="今天的景點"><a href="#mercato">中央市場</a><a href="#duomo-fi">花之聖母大教堂</a><a href="#pontevecchio">老橋</a><a href="#uffizi">烏菲茲美術館</a></nav></header>
+
+<article class="site" id="mercato">
+<figure class="ph"><img src="img/fi_mercato.jpg" alt="中央市場的鑄鐵柱頭與屋架"><figcaption>中央市場的鑄鐵柱頭與屋架<span class="cr">Francesco Bini，CC BY-SA 4.0，Wikimedia Commons</span></figcaption></figure>
+<h3>中央市場 <span class="it">Mercato Centrale</span></h3>
+<p class="lede">鑄鐵和玻璃蓋成的大市場，一樓是傳統攤商，二樓是美食街。離你們的住處不到 100 公尺。</p>
+<h4>歷史與故事</h4>
+<p>市場 1874 年落成，設計師正是蓋米蘭艾曼紐二世迴廊的門哥尼，兩天前才看過他的作品。當時佛羅倫斯剛當過義大利首都（1865–1871），城市大改造，把舊市場拆掉、在聖羅倫佐區蓋了這座現代化市場。</p>
+<h4>吃什麼</h4>
+<ol class="route">
+<li><b>二樓美食街</b>每天營業：現做義大利麵、披薩、松露、牛肚包、冰淇淋，攤位多、可以分著點，最適合三個人的第一餐。</li>
+<li><b>牛肚包（lampredotto）。</b>牛的第四個胃燉到軟爛，夾進麵包，淋綠色香草醬和辣油。這是佛羅倫斯最道地的街頭小吃，一樓老攤 Da Nerbone（1872 年開業）最有名。</li>
+<li><b>一樓傳統市場</b>多半只開到中午，而且週日休息；今天（週日）就吃二樓，想逛一樓的生鮮攤和乾貨，可以明天早上去比薩前繞一下。</li>
+</ol>
+</article>
+
+<article class="site big" id="duomo-fi">
+<figure class="ph"><img src="img/fi_duomo.jpg" alt="布魯內萊斯基的紅磚圓頂"><figcaption>布魯內萊斯基的紅磚圓頂<span class="cr">Vyacheslav Argenberg，CC BY 4.0，Wikimedia Commons</span></figcaption></figure>
+<h3>花之聖母大教堂 <span class="it">Cattedrale di Santa Maria del Fiore</span></h3>
+<p class="lede">紅磚大圓頂是佛羅倫斯的天際線，也是文藝復興建築的起點。旁邊的喬托鐘樓和聖若望洗禮堂組成一整組白、綠、粉紅大理石的建築群。</p>
+<dl class="info">
+<div><dt>今天</dt><dd>只看外觀；教堂本身免費，但排隊常很長</dd></div>
+<div><dt>登頂</dt><dd>圓頂 463 階、鐘樓 414 階，需另外預約（這趟沒排）</dd></div>
+</dl>
+<h4>歷史與故事</h4>
+<p>1296 年，富裕的佛羅倫斯共和國決定蓋一座壓倒對手比薩、西恩納的大教堂。工程由阿諾佛・迪坎比奧（Arnolfo di Cambio）開始，設計在接下來幾十年越改越大，最後定案要在中央蓋一個直徑 40 多公尺的八角形穹頂。問題是：當時沒有人知道這麼大的圓頂該怎麼蓋。牆蓋好了，中央的大洞卻空了好幾十年。</p>
+<p>1418 年，市政府舉辦公開競圖。金匠出身的菲利波・布魯內萊斯基（Filippo Brunelleschi）提出瘋狂的方案：不搭傳統的木頭拱架，而是讓圓頂「自己撐住自己」。他設計了內外兩層殼，中間夾著樓梯；磚塊以「人字形」砌法交錯，讓每一圈在未完成時就能互相卡住不塌；還發明了用牛拉動、可以換檔的起重機把石材吊上幾十公尺高。圓頂 1420 年動工、1436 年完成，至今仍是世界上最大的磚石穹頂，用了據估計約四百萬塊磚。</p>
+<p>教堂的白、綠、粉紅大理石正面其實很「新」：原本的正面在 16 世紀拆掉後一直空著，直到 1887 年才以新哥德式完工。旁邊的鐘樓由畫家喬托設計，1334 年動工。</p>
+<h4>必看</h4>
+<ol class="route">
+<li><b>繞教堂外圍走一圈。</b>從後方（東側）抬頭看圓頂，最能感受它的體量；繞到東南側，能看到圓頂底部只完成了一段的裝飾外廊，據說米開朗基羅嘲笑它像「蟋蟀籠」，工程就此停了。</li>
+<li><b>洗禮堂的《天堂之門》。</b>教堂正前方八角形的聖若望洗禮堂，東側（面對教堂那面）的金色青銅門是吉貝爾蒂花了 27 年做的，十塊方板刻舊約故事，用了透視法，讓淺浮雕看起來有深度。米開朗基羅稱讚它美得可以當「天堂的大門」，名字就這樣傳下來。現在門上是複製品，原件在對面的大教堂博物館。</li>
+<li><b>喬托鐘樓的底層浮雕</b>：一圈六角形小浮雕描繪人類的各種技藝，從耕田、紡織到醫學、天文，可以找找哪一塊是「醫學」。</li>
+</ol>
+</article>
+
+<article class="site" id="pontevecchio">
+<figure class="ph"><img src="img/fi_ponte.jpg" alt="從感恩橋看老橋"><figcaption>從感恩橋看老橋<span class="cr">Ingo Mehling，CC BY-SA 4.0，Wikimedia Commons</span></figcaption></figure>
+<h3>老橋 <span class="it">Ponte Vecchio</span></h3>
+<p class="lede">橋上蓋滿房子的中世紀石橋，兩側是一間間金飾店，上方還有一條給公爵走的秘密走廊。</p>
+<h4>歷史與故事</h4>
+<p>這裡從羅馬時代就有橋，今天的石橋是 1345 年洪水後重建的。最早橋上開的是肉舖和皮革店，直接把廢料丟進阿諾河，臭氣沖天。1565 年科西莫一世公爵請瓦薩里在橋上加蓋一條空中走廊（瓦薩里走廊），讓公爵能從辦公的舊宮一路走到河對岸住的碧提宮，不必和平民擠在街上。走廊蓋好後，公爵嫌腳下的肉舖太臭，1593 年他的兒子斐迪南一世乾脆下令，橋上只准開金飾店，這個規矩維持到今天。</p>
+<p>1944 年德軍撤離佛羅倫斯時炸毀了阿諾河上所有橋樑，只有老橋被留下，據說是希特勒本人下的命令，原因至今眾說紛紜。</p>
+<h4>必看</h4>
+<ol class="route">
+<li><b>橋中央的開口</b>有金匠切利尼的胸像，兩側開闊，可以看阿諾河上下游。</li>
+<li><b>最佳拍照點在隔壁的聖三一橋（Ponte Santa Trinita）</b>，往上游走 3 分鐘，回頭就能拍到整座老橋和上方的走廊。傍晚亮燈時最美。</li>
+<li><b>抬頭看橋上那排小圓窗</b>就是瓦薩里走廊。走廊 2024 年底重新開放，需另外預約，這趟沒排。</li>
+</ol>
+</article>
+
+<article class="site big" id="uffizi">
+<figure class="ph"><img src="img/fi_uffizi.jpg" alt="波提切利《維納斯的誕生》"><figcaption>波提切利《維納斯的誕生》<span class="cr">Sandro Botticelli，Public domain，Wikimedia Commons</span></figcaption></figure>
+<h3>烏菲茲美術館 <span class="it">Gallerie degli Uffizi</span></h3>
+<p class="lede">全世界最重要的文藝復興美術館。從中世紀的金底聖母到波提切利、達文西、米開朗基羅、拉斐爾、提香、卡拉瓦喬，西方繪畫史最精華的三百年都在這裡。</p>
+<dl class="info">
+<div><dt>預約</dt><dd>12/27 16:00（已買）；建議 15:40 到，安檢會排隊</dd></div>
+<div><dt>開放</dt><dd>週二到週日 8:15–18:30，週一休館</dd></div>
+<div><dt>建議時間</dt><dd>2–2.5 小時；館內有免費廁所與置物</dd></div>
+</dl>
+<h4>歷史與故事</h4>
+<p>「Uffizi」在義大利文就是「辦公室」。1560 年，科西莫一世・德・麥第奇公爵請瓦薩里蓋一棟長條形大樓，把佛羅倫斯政府的各個行政部門集中辦公，大樓就叫「烏菲茲」。後來麥第奇家族把頂樓長廊改成展示他們收藏的藝廊，這就是美術館的起源。</p>
+<p>麥第奇家族統治佛羅倫斯將近三百年，最後一位成員安娜・瑪麗亞・路易莎（Anna Maria Luisa de' Medici）在 1737 年與接手的洛林家族簽下「家族協定」：所有收藏全部留給佛羅倫斯，條件是永遠不得離開這座城市，供所有人觀賞。今天你們能在這裡看到這些作品，要感謝她。</p>
+<h4>必看與參觀路線（約 2 小時）</h4>
+<p>美術館大致照年代排列。走上頂樓後沿東側長廊前進，經過串連的小展間，再繞到西側長廊，最後往下走看 16、17 世紀的展廳。</p>
+<ol class="route">
+<li><b>三幅《寶座聖母》（同一個展廳）。</b>契馬布埃、杜喬、喬托各畫一幅，並排在同一個房間。從左到右看，聖母從扁平的金底聖像，慢慢變得有重量、有空間，喬托那幅的聖母膝蓋已經「坐」在寶座上。這是整個文藝復興的序曲。</li>
+<li><b>西蒙・馬蒂尼《天使報喜》。</b>金光閃閃的哥德式優雅，天使嘴裡說的話直接用金字刻在畫面上。</li>
+<li><b>皮耶羅・德拉・法蘭切斯卡《烏爾比諾公爵夫婦像》。</b>兩人側臉相對。公爵只畫左臉，因為他在一場比武中失去右眼，鼻樑還被削去一塊，好讓剩下的那隻眼睛看得更廣。</li>
+<li><b>菲利波・利皮《聖母子與兩天使》。</b>畫家本人是修士，卻和修女私奔；據說畫中溫柔的聖母就是以那位修女為模特兒。他的學生正是波提切利。</li>
+<li><b>波提切利展廳。</b>2026 年 6 月剛重新布置：《維納斯的誕生》和《春》第一次面對面掛著。<br>《維納斯的誕生》：愛神從海中誕生，站在貝殼上被西風吹向岸邊，春之女神拿著花袍迎接。這是古典神話裸體女性在中世紀之後第一次以這麼大的尺寸出現。<br>《春》：維納斯站在中央的橘樹林裡，右邊西風之神抓住仙女克洛莉絲，她嘴裡吐出花朵、變身成花神芙蘿拉；左邊三女神跳舞，邱比特在上方蒙眼射箭。畫中的花草據說有上百種可以辨識出品種，耐心看會找到很多。<br>同一區還有《東方三博士來朝》，畫面右下角穿黃袍、直視觀眾的男子，一般認為就是波提切利的自畫像。</li>
+<li><b>達文西展廳。</b>維羅基奧的《基督受洗》：左下角兩位天使中，左邊那位是年輕學徒達文西畫的，柔和得和整幅畫格格不入，傳說老師看了從此不再碰畫筆。旁邊是達文西自己的《天使報喜》，以及未完成、只有底稿的《東方三博士來朝》。</li>
+<li><b>講壇廳（Tribuna）。</b>1584 年為麥第奇家族收藏珍品而建的八角形房間，紅色牆面、貝殼鑲嵌的圓頂，只能從門口往內看。</li>
+<li><b>走廊盡頭的窗戶。</b>東西兩條長廊的轉角處有面向阿諾河的大窗，可以看到老橋和上方的瓦薩里走廊，是館內最好的風景。</li>
+<li><b>米開朗基羅《聖家族》（多尼圓形畫）。</b>他少數完成的木板畫，色彩鮮豔、人物肌肉像雕塑，聖母從後方把孩子遞過肩，扭轉的姿態預告了矯飾主義。</li>
+<li><b>拉斐爾《金翅雀聖母》、提香《烏爾比諾的維納斯》。</b>在後半段的 16 世紀展廳。提香的維納斯躺在床上直視觀眾，後來馬奈的《奧林匹亞》就是在向她致敬（也是挑釁）。</li>
+<li><b>卡拉瓦喬與阿特米希雅。</b>卡拉瓦喬的《美杜莎》畫在一面圓盾上，蛇髮女妖被砍頭的瞬間還在尖叫；《酒神巴克斯》手指甲裡有髒污。阿特米希雅・真蒂萊斯基的《猶滴斬殺赫羅弗尼斯》是巴洛克時期最震撼的畫之一，她是那個時代少數成功的女畫家。</li>
+</ol>
+<p class="tip">展廳會因工程輪流關閉，重要作品通常會移到別的房間。進館時看一下門口的公告，或下載官方 app 看當天配置。</p>
+</article>
+</section>
+
+<section class="day" id="d1228" data-city="fi">
+<header class="dayhead">
+<p class="dlabel">第 4 天 · 12/28（一）· 佛羅倫斯 ＋ 比薩</p>
+<h2>斜塔、修道院的香水、舊宮與夕陽</h2>
+<ol class="flow">
+<li>早上搭區間車到比薩（約 1 小時，車站現場買票）</li>
+<li>奇蹟廣場：斜塔、大教堂、洗禮堂</li>
+<li>中午前回佛羅倫斯 → 新聖母修道院藥局</li>
+<li>領主廣場、舊宮</li>
+<li>聖十字聖殿（週一開到 17:30）</li>
+<li>傍晚米開朗基羅廣場看夕陽與夜景（日落約 16:40）</li>
+</ol>
+<p class="note">今天排得很滿。比薩一定要早出門，回來後下午的四個點依體力取捨，米開朗基羅廣場的夕陽最不能錯過。週一烏菲茲、大衛像都休館，所以今天剛好去不受影響的地方。</p>
+<details class="legs"><summary>怎麼移動（9 段）</summary><ol><li><b>住處 → 新聖母車站</b><span class="how">步行　約 7 分</span><span class="det">車站自動售票機買區域車票</span></li><li><b>佛羅倫斯 → 比薩</b><span class="how">區間車（Regionale）　約 50–80 分</span><span class="det">單程約 €9，不用劃位；到 Pisa Centrale。若看板上車次停 Pisa San Rossore，在那站下離廣場更近</span></li><li><b>Pisa Centrale → 奇蹟廣場</b><span class="how">步行或公車　走約 20 分</span><span class="det">沿 Corso Italia 往北過河；或搭 LAM Rossa 公車</span></li><li><b>比薩 → 佛羅倫斯</b><span class="how">區間車　約 50–80 分</span><span class="det">回程車票一樣在車站機器買</span></li><li><b>新聖母車站 → 藥局</b><span class="how">步行　約 5 分</span><span class="det">Via della Scala 16</span></li><li><b>藥局 → 領主廣場、舊宮</b><span class="how">步行　約 12 分</span><span class="det">經新聖母廣場、Via de' Tornabuoni</span></li><li><b>舊宮 → 聖十字聖殿</b><span class="how">步行　約 8 分</span><span class="det">沿 Via dei Neri 往東</span></li><li><b>聖十字 → 米開朗基羅廣場</b><span class="how">步行或公車　走約 25–30 分</span><span class="det">過感恩橋（Ponte alle Grazie），沿 San Niccolò 的階梯往上；或搭 12、13 路公車</span></li><li><b>米開朗基羅廣場 → 住處</b><span class="how">公車或步行　公車約 25 分</span><span class="det">12、13 路公車都通往新聖母車站；走路下坡回市區約 35 分</span></li></ol></details>
+<nav class="chips" aria-label="今天的景點"><a href="#pisa">比薩奇蹟廣場</a><a href="#smn-farmacia">新聖母修道院藥局</a><a href="#signoria">領主廣場與舊宮</a><a href="#santacroce">聖十字聖殿</a><a href="#michelangelo">米開朗基羅廣場</a></nav></header>
+
+<article class="site big" id="pisa">
+<figure class="ph"><img src="img/pi_torre.jpg" alt="奇蹟廣場上的斜塔與大教堂"><figcaption>奇蹟廣場上的斜塔與大教堂<span class="cr">PaestumPaestum，CC BY 4.0，Wikimedia Commons</span></figcaption></figure>
+<h3>比薩奇蹟廣場 <span class="it">Piazza dei Miracoli, Pisa</span></h3>
+<p class="lede">一大片綠草地上，大教堂、洗禮堂、斜塔和墓園並排，白色大理石在冬天的陽光下很耀眼。</p>
+<dl class="info">
+<div><dt>交通</dt><dd>新聖母車站搭區間車到 Pisa Centrale，約 1 小時；再走 20–25 分鐘。部分車次停 Pisa San Rossore，離廣場只要走 5 分鐘</dd></div>
+<div><dt>登塔</dt><dd>限時段、限人數，建議先上官網 opapisa.it 訂；冬季大約 10:00–17:00（以官網為準）；8 歲以下不能登塔</dd></div>
+<div><dt>大教堂</dt><dd>需領免費的時段券或買聯票</dd></div>
+</dl>
+<h4>歷史與故事</h4>
+<p>11 世紀的比薩是地中海強權，和威尼斯、熱那亞爭奪海上貿易。1063 年比薩艦隊攻打當時阿拉伯人統治的巴勒莫，帶回大量戰利品，就用這筆錢蓋了大教堂。整個廣場是比薩海上帝國的炫富展示。</p>
+<p>斜塔是大教堂的鐘樓，1173 年動工。蓋到第三層時，地基下的軟黏土就撐不住，塔開始往南傾。剛好比薩陷入一連串戰爭，工程一停就是將近一百年，這段空檔反而讓土壤慢慢壓實，塔才沒有倒。後來的工匠試著把上面幾層蓋得「歪回來」，所以塔其實是微微彎曲的香蕉形。1372 年鐘室完工。</p>
+<p>到了 20 世紀，塔越來越斜，1990 年乾脆關閉，工程師在北側地基下一點一點抽掉泥土，讓塔「坐回去」一些。2001 年重新開放時傾斜減少了約 40 多公分，今天約傾斜 4 度，預計可以穩定幾百年。</p>
+<p>伽利略 1564 年在比薩出生。傳說他從斜塔上同時丟下兩顆重量不同的球，證明它們會同時落地；這個實驗很可能沒有真的發生過，但故事太好，人人都愛講。另一個傳說是他在大教堂裡看著吊燈擺動，發現了單擺的規律。</p>
+<h4>必看與參觀路線</h4>
+<ol class="route">
+<li><b>從廣場西側的城門進去</b>，第一眼看到斜塔從大教堂後面探出頭，最有戲劇感。</li>
+<li><b>登斜塔。</b>將近 300 階的螺旋石梯，越往上越能感覺到身體被塔拉著往一側傾。頂層可以俯瞰整個廣場和比薩的紅屋頂。</li>
+<li><b>大教堂。</b>黑白條紋的拱廊、金色的木頭天花板，講壇由喬瓦尼・皮薩諾雕刻，人物擠滿畫面、情緒激烈，是哥德雕刻的傑作。中殿那盞青銅吊燈就是「伽利略吊燈」。</li>
+<li><b>洗禮堂。</b>義大利最大的洗禮堂，聲學效果驚人：管理員每半小時左右會關上門、唱幾個音，聲音在圓頂裡疊成和弦，迴盪很久。有時間一定要等一次。</li>
+<li><b>拍照。</b>「推斜塔」的照片人人都拍，站在草地邊緣、讓同伴蹲低拍效果最好。</li>
+</ol>
+<p class="tip">比薩沒有可靠的免費公廁，出發前在佛羅倫斯先上；斜塔不能帶包包，要寄放在售票處旁的寄物處。</p>
+</article>
+
+<article class="site" id="smn-farmacia">
+
+<h3>新聖母修道院藥局 <span class="it">Officina Profumo-Farmaceutica di Santa Maria Novella</span></h3>
+<p class="lede">藏在修道院裡、世界最古老的藥局之一。拱頂大廳、木櫃和古董藥罐，本身就是一座博物館，而且免費入場。</p>
+<dl class="info">
+<div><dt>地址</dt><dd>Via della Scala 16（新聖母車站走 5 分鐘）</dd></div>
+<div><dt>退稅</dt><dd>同一天同一店消費滿 €70 可辦退稅，結帳時出示護照</dd></div>
+</dl>
+<h4>歷史與故事</h4>
+<p>道明會修士 1221 年來到佛羅倫斯，建立新聖母修道院，在院內的藥草園種植草藥，調製藥膏、香水與藥酒給修士和病人使用。名聲傳開後，1612 年正式對外營業。</p>
+<p>最有名的產品是「王后之水」（Acqua della Regina）：傳說是為了 1533 年嫁到法國的凱薩琳・德・麥第奇調製的香水，她把義大利的香水技術帶到法國宮廷。這款以柑橘為基調的古龍水至今仍在販售。</p>
+<h4>怎麼逛</h4>
+<ol class="route">
+<li><b>主廳</b>原本是修道院的禮拜堂，挑高拱頂上有 19 世紀的壁畫。</li>
+<li><b>往裡走</b>有舊藥房、草藥室，展示古老的蒸餾器具與藥罐。</li>
+<li><b>適合買的伴手禮：</b>石榴香氛、玫瑰水、手工香皂、各式乳霜。可以試聞，店員會協助。</li>
+</ol>
+</article>
+
+<article class="site big" id="signoria">
+<figure class="ph"><img src="img/fi_signoria.jpg" alt="領主廣場：左為舊宮，右為傭兵涼廊"><figcaption>領主廣場：左為舊宮，右為傭兵涼廊<span class="cr">Yair Haklai，CC BY-SA 4.0，Wikimedia Commons</span></figcaption></figure>
+<h3>領主廣場與舊宮 <span class="it">Piazza della Signoria · Palazzo Vecchio</span></h3>
+<p class="lede">佛羅倫斯的政治中心，七百年來一直是市政廳。廣場本身就是一座露天雕塑館。</p>
+<dl class="info">
+<div><dt>舊宮</dt><dd>週一 9:00–19:00；票價 €18（2026 年 2 月起調漲）；限時段入場，可先在官網買</dd></div>
+<div><dt>阿諾佛塔</dt><dd>9:00–17:00，另購票 €20；下雨關閉</dd></div>
+</dl>
+<h4>歷史與故事</h4>
+<p>舊宮 1299 年動工，由設計大教堂的同一位阿諾佛・迪坎比奧主持，是佛羅倫斯共和國議會（領主議會，Signoria）開會的地方，城堡般的外觀和 94 公尺的高塔顯示了中世紀城市政府的武力與威嚴。16 世紀科西莫一世公爵搬進來住，請瓦薩里把內部改造成豪華宮殿；他後來搬到河對岸的碧提宮，這裡從此被稱為「舊」宮。</p>
+<p>1498 年，主張禁慾、曾在廣場上發起「虛榮之火」焚燒書畫與奢侈品的修士薩佛納羅拉，被判異端，在同一個廣場上被處以火刑。廣場地面嵌有一塊圓形石牌標記他被燒死的位置，就在海神噴泉前方。</p>
+<h4>必看與參觀路線</h4>
+<ol class="route">
+<li><b>舊宮門口的大衛像。</b>這是複製品。米開朗基羅的原作 1504 年就立在這個位置，象徵小小的共和國敢於對抗強權（巨人歌利亞），1873 年才移到學院美術館室內。你們這趟沒排學院美術館，這裡和米開朗基羅廣場的兩尊複製品就是看大衛的機會。</li>
+<li><b>傭兵涼廊（Loggia dei Lanzi）。</b>廣場右側開放的拱廊裡，切利尼的銅像《柏修斯》高舉梅杜莎的頭顱，繞到背後看，柏修斯的頭盔後腦是切利尼的自畫像；詹波隆那的《強擄薩賓婦女》三個人螺旋扭在一起，必須繞一圈才看得完整。</li>
+<li><b>海神噴泉。</b>阿曼納提的作品，白色海神被佛羅倫斯人取笑為「大白胖子」（il Biancone）。</li>
+<li><b>舊宮內：五百人大廳。</b>長 50 多公尺的議事大廳，牆上是瓦薩里畫的佛羅倫斯戰勝比薩、西恩納的戰爭場面。傳說達文西未完成的壁畫《安吉亞里之戰》可能還藏在瓦薩里的壁畫後面，瓦薩里在畫中一面綠色旗幟上寫了「Cerca trova」（尋找就會找到），引發了許多猜測。</li>
+<li><b>弗朗切斯科一世的書房（Studiolo）。</b>一間沒有窗戶的小密室，牆上鑲滿畫板，後面藏著收藏珍寶的櫃子，是文藝復興版的「珍奇櫃」。</li>
+<li><b>地圖廳。</b>牆上的木櫃畫滿 16 世紀的世界地圖，找找看 16 世紀的人畫的亞洲長什麼樣子。</li>
+</ol>
+<p class="tip">舊宮後面 Via Filippina 有市立公廁；舊宮前有新的 Publiacqua 免費飲水機，可裝冰水和氣泡水。</p>
+</article>
+
+<article class="site big" id="santacroce">
+<figure class="ph"><img src="img/fi_santacroce.jpg" alt="聖十字聖殿正面"><figcaption>聖十字聖殿正面<span class="cr">Noemieleroux，CC BY-SA 4.0，Wikimedia Commons</span></figcaption></figure>
+<h3>聖十字聖殿 <span class="it">Basilica di Santa Croce</span></h3>
+<p class="lede">義大利的「先賢祠」。米開朗基羅、伽利略、馬基維利、羅西尼都葬在這裡，牆上還有喬托的壁畫和布魯內萊斯基的禮拜堂。</p>
+<dl class="info">
+<div><dt>開放</dt><dd>週一到週六 9:30–17:30；週日 12:30–17:45</dd></div>
+<div><dt>入口</dt><dd>教堂左側的 Largo Bargellini</dd></div>
+<div><dt>建議時間</dt><dd>1 小時；要趕米開朗基羅廣場的夕陽，16:00 前出來</dd></div>
+</dl>
+<h4>歷史與故事</h4>
+<p>這是世界上最大的方濟會教堂，1294 年動工。方濟會提倡清貧，教堂內部刻意簡樸：木頭屋頂、寬敞的大廳，好讓更多平民來聽道。諷刺的是，佛羅倫斯的富豪家族爭相在這裡出資蓋家族禮拜堂、安排墓位，這裡反而成了城中名人最想長眠的地方。</p>
+<p>1817 年，法國作家斯湯達爾在這裡看完壁畫後心跳加速、頭暈到幾乎昏倒，他把經歷寫進遊記。後來精神醫學界把觀賞大量藝術品後出現的心悸、暈眩等反應稱為「斯湯達爾症候群」，佛羅倫斯的醫院每年都會收治幾位。</p>
+<p>1966 年 11 月阿諾河大洪水，這一區淹水超過 5 公尺，契馬布埃的十字架受到嚴重損壞，成為那場水災的象徵。全世界的志願者「泥巴天使」湧入佛羅倫斯搶救藝術品。</p>
+<h4>必看與參觀路線</h4>
+<ol class="route">
+<li><b>右側第一座墓：米開朗基羅。</b>由瓦薩里設計，三位哭泣的女神分別代表繪畫、雕塑、建築。他 1564 年在羅馬去世，羅馬人想把他葬在當地，姪子把遺體偷偷裝在貨物裡運回佛羅倫斯。</li>
+<li><b>但丁的紀念碑。</b>就在米開朗基羅墓旁邊，但這是空墓：但丁被佛羅倫斯放逐，死在拉溫納，拉溫納至今拒絕歸還遺骨。教堂外廣場上的但丁雕像是 1865 年他六百歲冥誕時立的。</li>
+<li><b>馬基維利、羅西尼的墓</b>也在右側。馬基維利的墓誌銘大意是：「再多的讚詞也配不上這個名字。」</li>
+<li><b>伽利略的墓在左側</b>，入口對面。他因支持日心說被教會判罪，死後將近一百年才獲准葬入教堂正殿。</li>
+<li><b>祭壇右邊的巴爾迪禮拜堂與佩魯齊禮拜堂。</b>喬托晚年畫的聖方濟一生，其中《聖方濟之死》的弟子們哀悼的姿態極有人味，是喬托最成熟的作品。</li>
+<li><b>出教堂到迴廊：帕齊禮拜堂（Cappella dei Pazzi）。</b>布魯內萊斯基設計的小禮拜堂，灰色石材線條、白牆、圓頂，簡單到極致，是早期文藝復興建築的教科書範例。</li>
+<li><b>博物館：契馬布埃的《十字架》</b>，看得到洪水留下的大片剝落，修復後刻意保留了損傷。</li>
+</ol>
+</article>
+
+<article class="site" id="michelangelo">
+
+<h3>米開朗基羅廣場 <span class="it">Piazzale Michelangelo</span></h3>
+<p class="lede">阿諾河南岸山坡上的大陽台，整座佛羅倫斯在腳下展開：大教堂圓頂、舊宮高塔、老橋，遠方是托斯卡尼的山丘。這本書的封面照片就是在這裡拍的。</p>
+<dl class="info">
+<div><dt>交通</dt><dd>從聖十字聖殿過河走上坡約 25–30 分鐘；或搭 12、13 路公車</dd></div>
+<div><dt>時間</dt><dd>日落約 16:40，16:15 前到最好</dd></div>
+</dl>
+<h4>歷史與故事</h4>
+<p>廣場是 1869 年建築師朱塞佩・波吉（Giuseppe Poggi）設計的，那時佛羅倫斯是義大利的首都，城市拆掉中世紀城牆、闢建環城大道，這個觀景廣場就是改造計畫的一部分。廣場中央的青銅大衛像也是複製品，基座四周是米開朗基羅為麥第奇禮拜堂雕刻的四尊寓言像（明天早上就會看到原作）。</p>
+<h4>怎麼看</h4>
+<ol class="route">
+<li><b>先在欄杆邊找好位置</b>，太陽從左手邊（西方）落下，天色轉暗後城市一盞盞亮燈，圓頂打上暖光，這是全佛羅倫斯最經典的畫面。</li>
+<li><b>多走 10 分鐘到山上的聖米尼亞托教堂（San Miniato al Monte）。</b>11 世紀的羅馬式教堂，白綠大理石正面，在這裡看夕陽人少很多，傍晚修士有時會唱葛利果聖歌晚禱。</li>
+</ol>
+<p class="tip">天黑後回城走下坡約 20 分鐘，石階路暗，用手機照明。廣場有舊式市立公廁。</p>
+</article>
+</section>
+
+<section class="day" id="d1229" data-city="fi">
+<header class="dayhead">
+<p class="dlabel">第 5 天 · 12/29（二）早上 · 佛羅倫斯 → 羅馬</p>
+<h2>離開前，看米開朗基羅為麥第奇家族雕的墓</h2>
+<ol class="flow">
+<li>Residenza Martin 先退房寄行李（10:00 前）</li>
+<li><b>08:15</b> 麥第奇禮拜堂（離住處約 230 公尺）</li>
+<li>回住處拿行李，走 5 分鐘到車站</li>
+<li><b>10:43–12:20</b> 高鐵到羅馬</li>
+</ol>
+<details class="legs"><summary>怎麼移動（3 段）</summary><ol><li><b>住處 → 麥第奇禮拜堂</b><span class="how">步行　約 3 分</span><span class="det">先退房寄行李</span></li><li><b>住處 → 新聖母車站</b><span class="how">步行　約 7 分</span><span class="det">高鐵 10:43 發車，10:20 前到站</span></li><li><b>佛羅倫斯 → 羅馬特米尼</b><span class="how">高鐵　1 小時 37 分</span><span class="det">10:43–12:20（已買）</span></li></ol></details>
+</header>
+
+<article class="site big" id="medicee">
+<figure class="ph"><img src="img/fi_medicee.jpg" alt="新聖器室：烏爾比諾公爵羅倫佐之墓"><figcaption>新聖器室：烏爾比諾公爵羅倫佐之墓<span class="cr">George M. Groutas，CC BY 2.0，Wikimedia Commons</span></figcaption></figure>
+<h3>麥第奇禮拜堂 <span class="it">Museo delle Cappelle Medicee</span></h3>
+<p class="lede">聖羅倫佐教堂後方、麥第奇家族的陵墓。一間是鑲滿彩色寶石的「君主禮拜堂」，一間是米開朗基羅親手設計建築和雕像的「新聖器室」。</p>
+<dl class="info">
+<div><dt>開放</dt><dd>2026 年 3 月起週二到週日 8:15–18:50（週二有開）</dd></div>
+<div><dt>門票</dt><dd>€11，建議先上官網買（還沒買）</dd></div>
+<div><dt>建議時間</dt><dd>45 分鐘至 1 小時</dd></div>
+</dl>
+<h4>歷史與故事</h4>
+<p>麥第奇家族靠銀行業致富，掌控佛羅倫斯三百年，出了四位教宗、兩位法國王后。聖羅倫佐教堂是他們的家族教堂，歷代成員都葬在這裡。</p>
+<p>1520 年，出身麥第奇家族的教宗利奧十世和後來的教宗克萊孟七世，委託米開朗基羅設計一間新的墓室。他從建築到雕像一手包辦，斷斷續續做了十四年。期間麥第奇家族一度被趕出佛羅倫斯，米開朗基羅站在共和派那邊，甚至負責設計城防工事。1530 年麥第奇家族帶著軍隊回來，他躲了起來，據信就躲在新聖器室下方的一個小房間裡，牆上留下了他的炭筆素描。這個房間平時不開放，偶爾限量預約參觀。</p>
+<h4>必看與參觀路線</h4>
+<ol class="route">
+<li><b>地下墓室。</b>從入口進去先經過存放家族成員遺骸的墓室。</li>
+<li><b>君主禮拜堂（Cappella dei Principi）。</b>巨大的八角形圓頂大廳，牆面全用彩色大理石和半寶石拼嵌（佛羅倫斯稱為 pietra dura），工程從 17 世紀初一直做到 20 世紀。牆腳的一圈托斯卡尼城市徽章也是寶石拼成的，可以找找比薩和你們昨天看過的城市。</li>
+<li><b>新聖器室（Sagrestia Nuova）。</b>空間突然安靜下來：白牆、灰色石材線條，全是米開朗基羅的設計。兩面牆上是兩座公爵墓。</li>
+<li><b>烏爾比諾公爵羅倫佐的墓。</b>公爵托著下巴陷入沉思，被稱為「思想者」（il Pensieroso）；下方石棺上斜躺著《黎明》與《黃昏》，一個正要醒來、一個疲倦地沉下。</li>
+<li><b>內穆爾公爵朱利亞諾的墓。</b>對面這位公爵手握權杖，下方是《夜》與《晝》。《夜》是一位沉睡的女子，腳邊有貓頭鷹和面具；《晝》的臉只粗鑿出輪廓，沒有完成。米開朗基羅說他不刻公爵的真實長相，因為一千年後沒有人會在乎他們長什麼樣子。</li>
+<li><b>入口牆面的《麥第奇聖母》。</b>這面牆下方葬著「偉大的羅倫佐」（Lorenzo il Magnifico），也就是年輕時收留米開朗基羅、讓他在麥第奇府邸學藝的恩人，墓卻只是一塊樸素的石板。</li>
+</ol>
+</article>
+</section>
+<section class="day" id="d1229r" data-city="ro">
+<header class="dayhead">
+<p class="dlabel">第 5 天 · 12/29（二）下午 · 羅馬</p>
+<h2>永恆之城：萬神殿到西班牙階梯</h2>
+<ol class="flow">
+<li><b>12:20</b> 抵達特米尼車站 → Lexie Suites（13:00 後入住）</li>
+<li>A 線到 Barberini 或公車進舊城</li>
+<li>萬神殿 → 納沃納廣場 → 特雷維噴泉 → 西班牙階梯</li>
+</ol>
+<p class="note">這條路線全程步行約 3 公里，建議順序：萬神殿（要買票）→ 往西 5 分鐘到納沃納廣場 → 回頭往東 15 分鐘到特雷維 → 再 10 分鐘到西班牙階梯，最後從 Spagna 站搭 A 線回特米尼。天黑後特雷維和西班牙階梯打燈更好看，順序剛好。</p>
+<details class="legs"><summary>怎麼移動（6 段）</summary><ol><li><b>特米尼車站 → Lexie Suites</b><span class="how">步行　約 6 分</span><span class="det">從車站東北側出口往 Via Marsala，飯店在 Via dei Mille 7b</span></li><li><b>飯店 → 萬神殿</b><span class="how">公車 40 或 64　約 20 分</span><span class="det">特米尼車站前廣場上車，Largo di Torre Argentina 下車再走 5 分；64 路扒手多，背包背前面</span></li><li><b>萬神殿 → 納沃納廣場</b><span class="how">步行　約 5 分</span><span class="det">往西穿過小巷</span></li><li><b>納沃納 → 特雷維噴泉</b><span class="how">步行　約 15 分</span><span class="det">回頭往東，經萬神殿北側</span></li><li><b>特雷維 → 西班牙階梯</b><span class="how">步行　約 10 分</span><span class="det">沿 Via del Tritone 一帶往北</span></li><li><b>西班牙階梯 → 飯店</b><span class="how">地鐵 A 線　3 站＋走 6 分</span><span class="det">Spagna 上車往 Anagnina 方向，Termini 下車</span></li></ol></details>
+<nav class="chips" aria-label="今天的景點"><a href="#pantheon">萬神殿</a><a href="#navona">納沃納廣場</a><a href="#trevi">特雷維噴泉（許願池）</a><a href="#spagna">西班牙階梯</a></nav></header>
+
+<article class="site big" id="pantheon">
+<figure class="ph"><img src="img/ro_pantheon.jpg" alt="萬神殿的圓頂與圓洞"><figcaption>萬神殿的圓頂與圓洞<span class="cr">Julian Lupyan，CC0，Wikimedia Commons</span></figcaption></figure>
+<h3>萬神殿 <span class="it">Pantheon</span></h3>
+<p class="lede">保存最完整的古羅馬建築。一座兩千年前的混凝土圓頂，頂端開著一個圓洞，陽光像探照燈一樣在室內移動。</p>
+<dl class="info">
+<div><dt>門票</dt><dd>€7（2026 年 7 月起），建議先在官網預約時段</dd></div>
+<div><dt>開放</dt><dd>每天約 9:00–19:00（最後入場 18:30）；12/25、1/1 不開</dd></div>
+<div><dt>建議時間</dt><dd>30–45 分鐘</dd></div>
+</dl>
+<h4>歷史與故事</h4>
+<p>門廊上方刻著一行大字「M·AGRIPPA·L·F·COS·TERTIVM·FECIT」，意思是「魯西烏斯之子馬可斯・阿格里帕第三次任執政官時建造」。阿格里帕是奧古斯都的左右手，西元前 27 年蓋了第一座萬神殿，但那座早已燒毀。今天這座其實是哈德良皇帝在西元 118 到 125 年左右重建的，他謙虛地保留了原建造者的名字，讓後人誤會了一千多年。</p>
+<p>圓頂內部直徑約 43.3 公尺，從地面到頂端也是 43.3 公尺，整個空間剛好可以放進一顆完整的球。圓頂越往上越薄，混凝土裡混入的骨料也越往上越輕（底部用重石，頂部用輕盈的浮石）。一千三百多年間它都是世界最大的圓頂，直到布魯內萊斯基的佛羅倫斯圓頂才被超越，而至今它仍是世界上最大的無鋼筋混凝土圓頂。</p>
+<p>萬神殿能保存得這麼好，是因為 609 年拜占庭皇帝把它送給教宗，改成了教堂（殉道者聖母堂）。羅馬其他古代神廟被拆去當建材，它則因為是教堂而被保護下來。但它也沒逃過一劫：1625 年，出身巴貝里尼家族的教宗烏爾班八世拆下門廊天花板的青銅，熔掉拿去鑄造大砲，據說也用在聖彼得大教堂的華蓋上。羅馬人編了一句話諷刺他：「野蠻人沒做的事，巴貝里尼做了。」（Quod non fecerunt barbari, fecerunt Barberini）</p>
+<h4>必看與參觀路線</h4>
+<ol class="route">
+<li><b>門廊的 16 根花崗岩柱。</b>每一根都是整塊石頭，從埃及的採石場開採，沿尼羅河和地中海運來羅馬。</li>
+<li><b>巨大的青銅門</b>，一般認為是古羅馬時代留下來的，非常厚重。</li>
+<li><b>站到正中央抬頭看圓洞（oculus）。</b>直徑約 9 公尺，是建築唯一的光源。陽光在圓頂上投下一個光斑，隨著時間慢慢移動，像一座日晷。下雨時雨會直接落進來，看地板，有 22 個小排水孔。</li>
+<li><b>拉斐爾的墓。</b>左手邊的壁龕裡，文藝復興畫家拉斐爾 1520 年 37 歲去世後依他的遺願葬在這裡。墓上的拉丁文墓誌銘大意是：「這裡長眠的是拉斐爾，他在世時，大自然害怕被他征服；他死去時，大自然也想隨他而去。」</li>
+<li><b>兩位義大利國王的墓</b>：統一後的第一位國王維托里奧・艾曼紐二世（米蘭廣場上騎馬的那位）和他的兒子翁貝托一世。</li>
+<li><b>門外的噴泉和方尖碑</b>，旁邊有一座龍形水龍頭的 nasone，可以裝水。</li>
+</ol>
+</article>
+
+<article class="site" id="navona">
+<figure class="ph"><img src="img/ro_navona.jpg" alt="貝尼尼的四河噴泉"><figcaption>貝尼尼的四河噴泉<span class="cr">Ralf van Bühren，CC BY-SA 4.0，Wikimedia Commons</span></figcaption></figure>
+<h3>納沃納廣場 <span class="it">Piazza Navona</span></h3>
+<p class="lede">細長的橢圓形廣場，中央是貝尼尼的四河噴泉。冬天往年會有聖誕市集，一直擺到 1 月 6 日。</p>
+<h4>歷史與故事</h4>
+<p>廣場的形狀為什麼這麼奇怪？因為它就蓋在古羅馬的競技場上。西元 86 年左右，圖密善皇帝在這裡建了一座可容納約三萬人的運動場（Stadium of Domitian），舉辦田徑比賽。中世紀時人們把房子蓋在看台的遺跡上，中間的跑道就留下來成了廣場。廣場北端的地下還能看到競技場的遺跡。</p>
+<p>17 世紀，教宗依諾增爵十世（他的家族宮殿就在廣場邊）把這裡改造成巴洛克的舞台。中央的「四河噴泉」是貝尼尼 1651 年的作品：四位巨人分別代表當時人所知四大洲的大河：尼羅河（非洲）、恆河（亞洲）、多瑙河（歐洲）、拉普拉塔河（美洲）。尼羅河之神用布蒙著頭，因為當時沒有人知道尼羅河的源頭在哪裡。</p>
+<p>有個流傳很廣的故事：貝尼尼和對面聖依搦斯堂的建築師博洛米尼是死對頭，所以拉普拉塔河之神舉手擋著，好像怕教堂倒下來壓到他，尼羅河之神則蒙眼不想看對手醜陋的教堂。可惜這只是傳說，噴泉完成時教堂的正面根本還沒開始蓋。</p>
+<h4>怎麼逛</h4>
+<ol class="route">
+<li><b>四河噴泉</b>繞一圈，每一面的河神、動物和植物都不一樣（找找看美洲那一側的犰狳）。</li>
+<li><b>廣場兩端</b>還有兩座噴泉：南邊的摩爾人噴泉、北邊的海神噴泉。</li>
+<li><b>聖誕市集</b>賣木偶、糖果與「Befana」女巫玩偶，義大利傳說她會在 1 月 6 日主顯節前夜騎掃帚送禮物給小孩。</li>
+</ol>
+</article>
+
+<article class="site" id="trevi">
+<figure class="ph"><img src="img/ro_trevi.jpg" alt="特雷維噴泉"><figcaption>特雷維噴泉<span class="cr">Kurt Kaiser，CC0，Wikimedia Commons</span></figcaption></figure>
+<h3>特雷維噴泉（許願池） <span class="it">Fontana di Trevi</span></h3>
+<p class="lede">羅馬最大、最華麗的巴洛克噴泉，擠在一個小廣場裡，轉過街角突然撞見，水聲大得驚人。</p>
+<dl class="info">
+<div><dt>規定</dt><dd>2026 年起觀光客進入水池前方區域要付 €2，只收卡；外圍免費</dd></div>
+<div><dt>時間</dt><dd>週一、週五 11:30–22:00；其他日 09:00–22:00</dd></div>
+</dl>
+<h4>歷史與故事</h4>
+<p>噴泉的水來自「處女水道」（Aqua Virgo），由阿格里帕（又是萬神殿那位）在西元前 19 年興建，傳說是一位少女為口渴的士兵指出了水源，水道因此得名。這條兩千年前的水道至今仍在供水。古羅馬人習慣在水道的終點蓋一座華麗的「展示噴泉」，特雷維就是這條水道的終點。</p>
+<p>今天的噴泉由建築師尼古拉・薩爾維設計，1732 年動工、1762 年完工，薩爾維自己在完工前就過世了。中央站在貝殼戰車上的是海洋之神俄刻阿諾斯，兩匹海馬一匹馴服、一匹狂野，象徵大海的平靜與洶湧。</p>
+<p>1960 年費里尼的電影《甜蜜生活》裡，安妮塔・艾格寶穿著黑色禮服走進噴泉的場景讓它舉世聞名。</p>
+<h4>怎麼許願</h4>
+<ol class="route">
+<li><b>背對噴泉，右手拿硬幣從左肩往後丟。</b>丟一枚代表會再回到羅馬；傳說丟兩枚會遇到一段羅曼史，丟三枚會結婚（你們是蜜月，丟一枚就好）。</li>
+<li><b>硬幣去哪裡？</b>市政府定期清理，每年撈出超過一百萬歐元，捐給天主教慈善機構 Caritas 救助窮人。</li>
+<li><b>傍晚以後來</b>，噴泉打燈，人潮比白天少一點。這裡扒手很多，拍照時手機抓緊。</li>
+</ol>
+</article>
+
+<article class="site" id="spagna">
+<figure class="ph"><img src="img/ro_spagna.jpg" alt="西班牙階梯與破船噴泉"><figcaption>西班牙階梯與破船噴泉<span class="cr">2pi.pl，CC BY 3.0，Wikimedia Commons</span></figcaption></figure>
+<h3>西班牙階梯 <span class="it">Scalinata di Trinità dei Monti</span></h3>
+<p class="lede">135 級寬闊的石階，從西班牙廣場一路往上到山丘頂的雙塔教堂。電影《羅馬假期》裡奧黛麗赫本坐在這裡吃冰淇淋。</p>
+<h4>歷史與故事</h4>
+<p>階梯在 1723 到 1725 年間興建，經費其實是一位法國外交官的遺產，為了連接山頂法國人蓋的天主聖三教堂（Trinità dei Monti）和山下的廣場。之所以叫「西班牙」階梯，是因為廣場上有西班牙駐教廷大使館，大使館在這裡已經三百多年。</p>
+<p>階梯右側的粉紅色房子是英國詩人濟慈 1821 年 25 歲時因結核病過世的地方，現在是濟慈－雪萊紀念館。</p>
+<h4>怎麼逛</h4>
+<ol class="route">
+<li><b>破船噴泉（Fontana della Barcaccia）。</b>階梯下方一艘半沉的石船，是貝尼尼和他父親的作品。據說 1598 年台伯河大洪水時，有一艘船被沖到這裡擱淺，給了他們靈感。噴泉的水可以喝。</li>
+<li><b>不能坐在階梯上。</b>2019 年起禁止坐階梯、在上面吃東西，違者會被罰款，赫本的經典畫面只能站著重現了。</li>
+<li><b>爬到頂端回頭看。</b>正對面是康多提街（Via Condotti），名牌精品店一路排開，視線延伸到遠處的聖彼得大教堂圓頂，黃昏時很美。</li>
+</ol>
+</article>
+</section>
+
+<section class="day" id="d1230" data-city="ro">
+<header class="dayhead">
+<p class="dlabel">第 6 天 · 12/30（三）· 梵蒂岡</p>
+<h2>世界上最小的國家，人類最大的藝術寶庫</h2>
+<ol class="flow">
+<li>A 線到 Ottaviano，走 10 分鐘到博物館入口</li>
+<li><b>08:00</b> 梵蒂岡博物館＋西斯廷禮拜堂（已買）</li>
+<li>出來後走 15 分鐘到聖天使城堡，附近午餐</li>
+<li>下午聖彼得大教堂（週三上午可能有教宗接見，大教堂中午後才開）</li>
+<li>晚上台伯河對岸區（Trastevere）晚餐</li>
+</ol>
+<p class="note">梵蒂岡城國面積只有 0.44 平方公里，是世界上最小的國家，有自己的郵局、郵票和瑞士衛隊。今天走路的量很大，穿最好走的鞋。教堂與西斯廷禮拜堂都要遮肩膀和膝蓋。</p>
+<details class="legs"><summary>怎麼移動（5 段）</summary><ol><li><b>飯店 → 梵蒂岡博物館</b><span class="how">地鐵 A 線　約 15 分＋走 7–10 分</span><span class="det">Termini 上車往 Battistini 方向，Cipro 或 Ottaviano 下車；8:00 入場，7:15 出門</span></li><li><b>博物館 → 聖天使城堡</b><span class="how">步行　約 20 分</span><span class="det">沿 Borgo Pio 的小巷往東</span></li><li><b>聖天使城堡 → 聖彼得大教堂</b><span class="how">步行　約 10 分</span><span class="det">沿協和大道（Via della Conciliazione）直走</span></li><li><b>聖彼得 → 台伯河對岸區</b><span class="how">步行　約 25 分</span><span class="det">沿 Via della Lungara 往南</span></li><li><b>台伯河對岸區 → 飯店</b><span class="how">公車 H 或計程車　約 25 分</span><span class="det">Viale di Trastevere 上 H 路公車，直達特米尼；計程車約 €15–20</span></li></ol></details>
+<nav class="chips" aria-label="今天的景點"><a href="#vaticani">梵蒂岡博物館</a><a href="#castel">聖天使城堡</a><a href="#sanpietro">聖彼得大教堂與廣場</a><a href="#trastevere">台伯河對岸區</a></nav></header>
+
+<article class="site big" id="vaticani">
+<figure class="ph"><img src="img/ro_vaticani.jpg" alt="米開朗基羅《創造亞當》，西斯廷禮拜堂天頂"><figcaption>米開朗基羅《創造亞當》，西斯廷禮拜堂天頂<span class="cr">Michelangelo，Public domain，Wikimedia Commons</span></figcaption></figure>
+<h3>梵蒂岡博物館 <span class="it">Musei Vaticani</span></h3>
+<p class="lede">歷代教宗五百年的收藏，展廳總長約 7 公里。走到最後是西斯廷禮拜堂，米開朗基羅的天頂畫與《最後的審判》。</p>
+<dl class="info">
+<div><dt>預約</dt><dd>12/30 08:00（已買）；7:45 到入口排安檢</dd></div>
+<div><dt>建議時間</dt><dd>3 小時（只看重點）</dd></div>
+<div><dt>規定</dt><dd>西斯廷禮拜堂內禁止拍照、要保持安靜；大背包需寄放</dd></div>
+</dl>
+<h4>歷史與故事</h4>
+<p>博物館的起點是一件雕塑。1506 年，羅馬一位農夫在自家葡萄園挖到一組古代大理石像，正是羅馬作家老普林尼記載過的《拉奧孔》。教宗儒略二世馬上派米開朗基羅去鑑定，隨後買下這件作品，放在梵蒂岡的庭院裡展示，這就是梵蒂岡博物館的開始。</p>
+<p>西斯廷禮拜堂由教宗西斯篤四世在 1473 到 1481 年間興建（「西斯廷」就來自他的名字），至今仍是樞機主教選舉新教宗的地方：選舉期間煙囪冒黑煙表示還沒選出，白煙表示新教宗誕生。2025 年 5 月選出現任教宗良十四世的祕密會議就在這裡舉行。</p>
+<p>1508 年，儒略二世要求米開朗基羅畫禮拜堂的天頂。米開朗基羅自認是雕刻家，百般不願意，最後仍在搭起的鷹架上仰頭作畫四年，1512 年完成，面積超過 500 平方公尺。二十多年後，他又回來在祭壇牆上畫了《最後的審判》（1536–1541）。這幅畫 2026 年 2 月到 3 月才剛做完一次大規模的清潔維護，去除了表面一層白色薄霧，你們會看到修復後的顏色。</p>
+<h4>必看與參觀路線（約 3 小時）</h4>
+<ol class="route">
+<li><b>繪畫館（Pinacoteca）。</b>入口後右手邊，很多人跳過，但很值得：拉斐爾最後的作品《基督顯聖容》、達文西未完成的《聖傑羅姆》、卡拉瓦喬的《基督下葬》。一大早人少，先看這裡。</li>
+<li><b>松果庭院（Cortile della Pigna）。</b>一顆近 4 公尺高的古羅馬青銅大松果，原本是古代噴泉；庭院中央還有一顆現代的金屬大球《球中球》。</li>
+<li><b>庇護－克萊孟博物館的八角庭院。</b>古典雕塑的殿堂：《拉奧孔》中祭司和兩個兒子被海蛇纏繞，痛苦扭曲的肌肉影響了米開朗基羅一生；《觀景殿的阿波羅》曾被認為是完美人體的標準。</li>
+<li><b>《觀景殿軀幹》（Torso del Belvedere）。</b>一具沒有頭、沒有手腳的男性軀幹，米開朗基羅極為推崇，天頂畫上許多人體都看得出它的影子。</li>
+<li><b>圓形大廳</b>中央一個用整塊紫斑岩雕成的巨大浴盆，直徑將近 5 公尺。</li>
+<li><b>燭台廊、掛毯廊、地圖廊。</b>一條接一條的長廊，地圖廊長約 120 公尺，牆上是 16 世紀繪製的義大利各地地圖，你們這趟去的倫巴底、托斯卡尼、拉齊奧都找得到；抬頭的金色天花板也很驚人。</li>
+<li><b>拉斐爾廳。</b>四間房間是拉斐爾和他的工作室為儒略二世畫的。其中「簽字廳」裡的《雅典學院》最有名：中央兩人是柏拉圖（以達文西為模特兒，手指天）和亞里斯多德（手掌向地），前景托著頭沉思的是赫拉克利特，據說以米開朗基羅為模特兒；右下角戴黑帽、望向觀眾的年輕人是拉斐爾自己。</li>
+<li><b>西斯廷禮拜堂。</b>進去後先別急著抬頭，往前走到中段再找位置。<br><b>天頂</b>：九幅《創世紀》場景從祭壇往入口排，最有名的是《創造亞當》，上帝與亞當的手指幾乎碰到。仔細看包著上帝和天使的紅色斗篷，形狀很像人腦的剖面，1990 年一位醫師在醫學期刊上提出這個看法，一直有人討論。四周還有先知和女預言家，舉著書、回頭張望的《德爾斐女預言家》是最美的一位。<br><b>《最後的審判》</b>：中央年輕強壯的基督舉起右手，左邊的人得救上升、右邊的人被拖下地獄。基督腳邊的聖巴多羅買（就是米蘭主教座堂那位被剝皮的聖人）手上提著一張自己的人皮，人皮上扭曲的臉一般認為是米開朗基羅的自畫像。右下角地獄判官米諾斯長著驢耳、被蛇纏住，是在報復批評這幅畫「裸體太多」的教廷官員比亞喬，據說他向教宗抱怨，教宗回答：「地獄不歸我管。」<br><b>兩側牆壁</b>的壁畫常被忽略，其實是波提切利、佩魯吉諾、吉蘭達奧等人的作品，比天頂還早三十年。</li>
+<li><b>出口的螺旋樓梯。</b>1932 年設計的雙螺旋坡道，從上往下拍是經典畫面（若出口開放）。</li>
+</ol>
+<p class="tip">館內多處有免費廁所，西斯廷禮拜堂出口附近最好找。館內禁止自拍棒與閃光燈。</p>
+</article>
+
+<article class="site" id="castel">
+<figure class="ph"><img src="img/ro_castel.jpg" alt="聖天使堡與聖天使橋"><figcaption>聖天使堡與聖天使橋<span class="cr">AngMoKio，CC BY-SA 2.5，Wikimedia Commons</span></figcaption></figure>
+<h3>聖天使城堡 <span class="it">Castel Sant'Angelo</span></h3>
+<p class="lede">台伯河邊的圓柱形巨堡，先是皇帝的陵墓，再當教宗的避難所、監獄，現在是博物館。頂樓有羅馬最好的聖彼得大教堂視角。</p>
+<dl class="info">
+<div><dt>門票</dt><dd>€18（2026 年 7 月起）</dd></div>
+<div><dt>開放</dt><dd>週二到週日約 9:00–19:30，週一休館</dd></div>
+<div><dt>建議時間</dt><dd>1–1.5 小時</dd></div>
+</dl>
+<h4>歷史與故事</h4>
+<p>城堡原本是哈德良皇帝（就是重建萬神殿那位）為自己和家族蓋的陵墓，西元 139 年左右完成。後來羅馬城防需要，它被改成堡壘。</p>
+<p>名字來自一個傳說：590 年羅馬瘟疫肆虐，教宗額我略一世帶領遊行祈禱，看見天使長米迦勒出現在陵墓頂上，把劍收回鞘中，不久瘟疫就結束了。從此這裡就叫「聖天使堡」，頂端立著天使收劍的銅像。</p>
+<p>城堡和梵蒂岡之間有一條約 800 公尺長的高架通道「博爾哥通道」（Passetto di Borgo）。1527 年神聖羅馬帝國的軍隊攻陷並洗劫羅馬，教宗克萊孟七世（就是委託米開朗基羅做麥第奇禮拜堂的那位）就是沿著這條通道逃進城堡，躲了好幾個月。普契尼的歌劇《托斯卡》最後一幕，女主角就是從這座城堡的平台上縱身躍下。</p>
+<h4>必看與參觀路線</h4>
+<ol class="route">
+<li><b>先走聖天使橋過河。</b>橋上十尊天使像出自貝尼尼的設計，每一位手上拿著耶穌受難的刑具（荊棘冠、十字架、釘子等）。</li>
+<li><b>古羅馬的螺旋坡道。</b>入口後是一條原始的磚造坡道，當年送葬隊伍就是沿著它把皇帝的骨灰送進墓室。</li>
+<li><b>教宗寓所。</b>文藝復興時期的教宗把城堡上層改成豪華的公寓，其中保祿三世的大廳有整面的壁畫。</li>
+<li><b>天使平台。</b>頂樓的平台正對聖彼得大教堂的圓頂，台伯河、聖天使橋、整個羅馬都在腳下。這就是托斯卡跳下去的地方。</li>
+</ol>
+</article>
+
+<article class="site big" id="sanpietro">
+<figure class="ph"><img src="img/ro_sanpietro.jpg" alt="從廣場看聖彼得大教堂"><figcaption>從廣場看聖彼得大教堂<span class="cr">Mstyslav Chernov，CC BY-SA 3.0，Wikimedia Commons</span></figcaption></figure>
+<h3>聖彼得大教堂與廣場 <span class="it">Basilica di San Pietro</span></h3>
+<p class="lede">天主教世界的中心，世界上最大的教堂之一。米開朗基羅設計的圓頂、貝尼尼的廣場與華蓋，還有米開朗基羅 24 歲完成的《聖殤》。</p>
+<dl class="info">
+<div><dt>門票</dt><dd>教堂免費，要排安檢；登圓頂另外收費</dd></div>
+<div><dt>注意</dt><dd>週三上午若在廣場舉行教宗公開接見，大教堂中午過後才開放；嚴格要求遮肩膀和膝蓋</dd></div>
+<div><dt>建議時間</dt><dd>1–1.5 小時（登頂再加 1 小時）</dd></div>
+</dl>
+<h4>歷史與故事</h4>
+<p>耶穌的門徒彼得約在西元 64 年後於羅馬殉道，葬在梵蒂岡山丘上的墓地。4 世紀，第一位信奉基督教的君士坦丁大帝在他的墓上蓋了一座大教堂，天主教會認為歷任教宗都是彼得的繼承人。</p>
+<p>一千多年後舊教堂已經破敗，1506 年儒略二世決定拆掉重蓋。這項工程前後耗費 120 年，經手的建築師包括布拉曼特、拉斐爾、米開朗基羅、馬德諾、貝尼尼，1626 年才祝聖完工。為了籌措經費，教會大量販售贖罪券，引發馬丁路德的不滿，宗教改革因此而起。這座教堂在某種意義上把歐洲分成了兩半。</p>
+<p>米開朗基羅 71 歲時接下總建築師的工作，不收任何報酬，設計了巨大的圓頂。他沒有活到完工，圓頂在 1590 年才由後人蓋好，高約 136 公尺。</p>
+<h4>必看與參觀路線</h4>
+<ol class="route">
+<li><b>聖彼得廣場。</b>貝尼尼 1656 到 1667 年設計的柱廊，像一雙張開的手臂擁抱信徒。廣場地面兩座噴泉之間各有一塊圓形石板，站在上面看柱廊，四排柱子會重疊成一排，非常神奇。</li>
+<li><b>聖門。</b>入口右邊那扇門只在「禧年」才打開，2025 年禧年在 2026 年 1 月結束後已經封起來了。</li>
+<li><b>米開朗基羅的《聖殤》。</b>進門後右手邊第一個禮拜堂。1499 年完成時他才 24 歲。聖母抱著死去的耶穌，臉卻年輕而平靜。有人批評聖母看起來比兒子還年輕，他回答：純潔的女人不會老。這是他唯一簽名的作品：聽到有人把功勞歸給別人，他半夜潛進去，在聖母胸前的綬帶上刻了自己的名字。1972 年有人持鐵鎚攻擊雕像，修復後從此放在防彈玻璃後面。把它和米蘭的《隆達尼尼聖殤》對照：一個是年輕天才的完美，一個是老人最後的掙扎。</li>
+<li><b>聖彼得銅像。</b>中殿右側一尊坐著的青銅聖彼得像，右腳已經被幾百年來朝聖者的親吻與觸摸磨得光滑變形。</li>
+<li><b>貝尼尼的青銅華蓋（Baldacchino）。</b>主祭壇上方將近 30 公尺高的扭轉銅柱華蓋，就在聖彼得墓的正上方。據說部分青銅就是從萬神殿門廊拆下來的（下午才看過萬神殿，對照一下）。</li>
+<li><b>聖彼得寶座（Cathedra Petri）。</b>最深處的半圓壁龕，貝尼尼設計的金色寶座與光芒，中央那扇鴿子圖案的黃色玻璃窗在午後陽光下會發光。</li>
+<li><b>圓頂內側的拉丁文字</b>：繞著圓頂底部一圈兩公尺高的金字，是耶穌對彼得說的「你是彼得，我要把我的教會建造在這磐石上」。</li>
+<li><b>登圓頂（選擇性）。</b>可搭電梯到一半，再爬約 320 階，最後一段的樓梯隨著圓頂的弧度傾斜。頂端可以俯瞰聖彼得廣場的鑰匙形狀和整個羅馬。冬天下午關得早，排在大教堂之前或乾脆跳過。</li>
+</ol>
+<p class="tip">廣場上有免費廁所，不用過安檢：面對大教堂右側郵局旁，以及左側柱廊那一邊。瑞士衛隊的彩色條紋制服在右側的青銅門可以看到。</p>
+</article>
+
+<article class="site" id="trastevere">
+<figure class="ph"><img src="img/ro_trastevere.jpg" alt="台伯河對岸區的小巷"><figcaption>台伯河對岸區的小巷<span class="cr">Alessandro Cossu，CC BY-SA 4.0，Wikimedia Commons</span></figcaption></figure>
+<h3>台伯河對岸區 <span class="it">Trastevere</span></h3>
+<p class="lede">「Trastevere」就是「台伯河的那一邊」。石板小巷、爬藤的牆、晾在窗外的衣服，入夜後是羅馬最有氣氛的晚餐區。</p>
+<h4>歷史與故事</h4>
+<p>古羅馬時代這裡住的是外國人、水手和漁夫，與河對岸的權貴區分開；中世紀起是勞工階級的街區，居民自認是「最道地的羅馬人」，說話帶著濃重的方言。現在雖然觀光化了，晚上巷子裡仍是本地人與觀光客混在一起的熱鬧。</p>
+<h4>怎麼逛、吃什麼</h4>
+<ol class="route">
+<li><b>越台伯河上的西斯托橋（Ponte Sisto）</b>走進來最有感覺。</li>
+<li><b>越台伯河聖母大殿（Santa Maria in Trastevere）。</b>羅馬最古老的聖母教堂之一，晚上正面的金色馬賽克打燈很美，可以進去看 12 世紀的後殿馬賽克。</li>
+<li><b>羅馬四大經典麵：</b>培根蛋麵（Carbonara）、黑胡椒起司麵（Cacio e pepe）、番茄豬頰肉麵（Amatriciana）、豬頰肉起司麵（Gricia）。開胃小點必點炸米球（Supplì），咬開會拉出起司絲。</li>
+</ol>
+<p class="tip">很多熱門餐廳要訂位；12/30 是跨年前一晚，人會比平常多。</p>
+</article>
+</section>
+
+<section class="day" id="d1231" data-city="ro">
+<header class="dayhead">
+<p class="dlabel">第 7 天 · 12/31（四）跨年夜 · 古羅馬</p>
+<h2>競技場、古羅馬廣場、帕拉提諾山</h2>
+<ol class="flow">
+<li>B 線到 Colosseo</li>
+<li><b>08:45</b> 競技場地下層＋競技場地面（已買）</li>
+<li>古羅馬廣場 → 帕拉提諾山（冬季 15:30 最後入場、16:30 關門）</li>
+<li>下午回飯店休息，晚上附近簡單吃</li>
+<li>午夜出門跨年</li>
+</ol>
+<p class="note">今天看的是兩千年前羅馬帝國的心臟。三個景點共用一張票，競技場地下層有固定導覽時間，遲到可能就進不去，提早 20 分鐘到。古羅馬廣場與帕拉提諾山多是戶外碎石路和上下坡，帶水和小點心。</p>
+<details class="legs"><summary>怎麼移動（4 段）</summary><ol><li><b>飯店 → 競技場</b><span class="how">地鐵 B 線　2 站，約 5 分</span><span class="det">Termini 上車往 Laurentina 方向，Colosseo 下車；08:45 地下層，08:15 出門</span></li><li><b>競技場 → 古羅馬廣場 → 帕拉提諾山</b><span class="how">園區內步行　—</span><span class="det">同一張票；古羅馬廣場入口在提圖斯凱旋門附近</span></li><li><b>園區 → 飯店</b><span class="how">地鐵 B 線　2 站</span><span class="det">Colosseo → Termini</span></li><li><b>飯店 → 帝國廣場大道、競技場（跨年）</b><span class="how">步行　約 20–25 分</span><span class="det">有演唱會時 Colosseo、Circo Massimo 站晚上關閉；回程也走大路</span></li></ol></details>
+<nav class="chips" aria-label="今天的景點"><a href="#colosseo">競技場</a><a href="#foro">古羅馬廣場</a><a href="#palatino">帕拉提諾山</a><a href="#capodanno">在羅馬跨年</a></nav></header>
+
+<article class="site big" id="colosseo">
+<figure class="ph"><img src="img/ro_colosseo.jpg" alt="競技場"><figcaption>競技場<span class="cr">Nicholas Hartmann，CC BY-SA 4.0，Wikimedia Commons</span></figcaption></figure>
+<h3>競技場 <span class="it">Colosseo · Amphitheatrum Flavium</span></h3>
+<p class="lede">古羅馬最大的圓形劇場，可容納五萬多名觀眾。角鬥士、猛獸、海戰表演都在這裡上演。你們買的是可以走進地下層和競技場地面的票。</p>
+<dl class="info">
+<div><dt>票種</dt><dd>「Full Experience 地下層＋競技場地面」（官方價 €24），含古羅馬廣場與帕拉提諾山</dd></div>
+<div><dt>注意</dt><dd>實名制，帶護照；這種票在競技場內最多停留 90 分鐘</dd></div>
+</dl>
+<h4>歷史與故事</h4>
+<p>西元 64 年羅馬大火後，暴君尼祿在市中心占地蓋了奢華的「金宮」，還挖了一座人工湖。尼祿死後，新上任的維斯帕先皇帝為了收買民心，把湖填平，在原地蓋一座給全民使用的劇場。工程費用據信來自西元 70 年攻陷耶路撒冷、洗劫聖殿得到的財寶。西元 80 年，他的兒子提圖斯舉行了長達 100 天的開幕慶典，據記載有數千頭動物在表演中被殺。</p>
+<p>它的正式名稱是「弗拉維圓形劇場」（弗拉維是皇室家族的姓氏）。「Colosseum」這個名字是中世紀才出現的，一般認為來自旁邊一座尼祿的巨大銅像「Colossus」。</p>
+<p>設計極為先進：80 個入口，觀眾憑票上的號碼找到對應的拱門和座位區，據估計幾分鐘就能讓全場散場。頂端還有由海軍水手操作的巨大遮陽篷（velarium）。座位依身分分層，越往上越低階，女性和奴隸在最頂層。</p>
+<p>中世紀地震震垮了南側外牆，之後幾百年競技場成了採石場，石材被拿去蓋教堂和宮殿。牆上那些密密麻麻的小洞，是當時人們為了挖出石塊間固定用的鐵扣所留下的。</p>
+<h4>必看與參觀路線</h4>
+<ol class="route">
+<li><b>地下層（Hypogeum）。</b>這是你們票的重點。競技場的木頭地板早已不在，底下露出一座迷宮：圖密善皇帝加建的通道、獸籠和數十座靠人力絞盤運作的升降機。表演時猛獸和布景從活板門突然升上競技場，觀眾看不到後台的機關。導覽會帶你們走進這些通道。</li>
+<li><b>競技場地面。</b>站在重建的一段木地板上，從角鬥士的視角環顧四周的看台，想像五萬人的吼聲。</li>
+<li><b>一、二樓看台。</b>從上方俯瞰整個橢圓和地下層的結構，看看你剛剛走過的迷宮。二樓有小型展覽，展出出土的文物。</li>
+<li><b>出口外的君士坦丁凱旋門。</b>競技場旁那座三拱的大凱旋門建於西元 315 年，紀念君士坦丁打贏內戰。上面很多浮雕是從更早的紀念碑上拆來拼的，可以看出風格不一致。</li>
+</ol>
+<p class="tip">園區內有廁所，進場前先上。冬天地下層比地面冷。</p>
+</article>
+
+<article class="site big" id="foro">
+<figure class="ph"><img src="img/ro_foro.jpg" alt="從卡比托利歐山俯瞰古羅馬廣場"><figcaption>從卡比托利歐山俯瞰古羅馬廣場<span class="cr">BeBo86，CC BY-SA 3.0，Wikimedia Commons</span></figcaption></figure>
+<h3>古羅馬廣場 <span class="it">Foro Romano</span></h3>
+<p class="lede">一千年間羅馬帝國的政治、宗教、商業中心。今天是一片斷柱與基座，需要一點想像力，但每一塊石頭都有故事。</p>
+<h4>歷史與故事</h4>
+<p>這裡原本是幾座山丘之間的沼澤，西元前 7 世紀排乾後成了市集與聚會場所，後來元老院、神廟、法院、凱旋門一座座蓋起來。凱撒在這裡被火化，西塞羅在這裡演講，凱旋的將軍帶著戰俘沿「聖道」遊行到卡比托利歐山。帝國衰亡後，廣場被泥土和瓦礫掩埋，中世紀時被叫做「牛的牧場」（Campo Vaccino），真的有人在這裡放牛。19 世紀開始考古挖掘才重見天日。</p>
+<h4>必看與參觀路線</h4>
+<p>從競技場這一側的入口進去，沿著聖道（Via Sacra）往西走到卡比托利歐山腳：</p>
+<ol class="route">
+<li><b>提圖斯凱旋門。</b>紀念提圖斯攻陷耶路撒冷。拱門內側的浮雕上，羅馬士兵抬著從聖殿奪來的七枝燭台，這是當年戰利品唯一的同時代圖像。多年來許多猶太人拒絕從這座拱門下走過。</li>
+<li><b>馬克森提烏斯與君士坦丁巴西利卡。</b>右手邊三座巨大的磚造拱頂，原本是法院大廳的側廊，光是殘存的一側就讓人想像原本的規模。</li>
+<li><b>維斯塔神廟與維斯塔貞女之家。</b>圓形的小神廟裡，六位貞女日夜守護象徵羅馬永存的聖火，任期 30 年，若破戒會被活埋。旁邊的庭院水池邊還排列著她們的雕像。</li>
+<li><b>凱撒神廟。</b>西元前 44 年 3 月 15 日凱撒遇刺後，遺體就在這裡火化。殘存的半圓形祭壇上至今常有人獻花。</li>
+<li><b>元老院（Curia Julia）。</b>那棟完整的方形磚造建築，因為後來被改成教堂而保存下來，裡面還留著古羅馬的大理石地板。</li>
+<li><b>塞維魯凱旋門與講壇（Rostra）。</b>講壇是演說台，名字來自上面裝飾的敵艦船首（rostrum）；英文「rostrum」講台一詞由此而來。</li>
+<li><b>薩圖恩神廟的八根柱子。</b>廣場西端最上鏡的柱廊，神廟地下室是羅馬的國庫。</li>
+</ol>
+<p class="tip">聖道上有三座 nasoni 飲水口，水壺可以在這裡補滿。</p>
+</article>
+
+<article class="site" id="palatino">
+<figure class="ph"><img src="img/ro_palatino.jpg" alt="從帕拉提諾山望向古羅馬廣場"><figcaption>從帕拉提諾山望向古羅馬廣場<span class="cr">佚名，Public domain，Wikimedia Commons</span></figcaption></figure>
+<h3>帕拉提諾山 <span class="it">Palatino</span></h3>
+<p class="lede">羅馬七丘中最古老的一座，傳說羅馬城在這裡誕生。後來皇帝都住在這座山上，英文的「宮殿」（palace）一詞就源自它的名字。</p>
+<h4>歷史與故事</h4>
+<p>傳說中，雙胞胎羅慕路斯與雷穆斯被丟進台伯河，被母狼救起哺育。長大後兩人要建城，為了城牆起了爭執，羅慕路斯殺死弟弟，在帕拉提諾山上建立羅馬，傳統上把這一天定為西元前 753 年 4 月 21 日。考古學家真的在山上找到了西元前 8 世紀的茅屋遺跡。</p>
+<p>共和時期這裡是富人的住宅區，奧古斯都出生在這裡、當上皇帝後也住在這裡。之後歷任皇帝不斷擴建，到了圖密善時代，整座山頂幾乎被一座巨大宮殿覆蓋。</p>
+<h4>必看</h4>
+<ol class="route">
+<li><b>法爾內塞花園的觀景台。</b>16 世紀貴族在宮殿遺跡上蓋的花園，北側的平台可以俯瞰整片古羅馬廣場，是理解廣場配置最好的位置，建議先上來看全貌。</li>
+<li><b>弗拉維宮與奧古斯都宮</b>的遺跡，還有一座皇帝私人用的長條形「競技場」。</li>
+<li><b>南側往下看馬克西穆斯競技場（Circo Massimo）。</b>古羅馬的戰車競賽場，據估計可容納 15 萬人以上。今晚的跨年演唱會若有舉辦，就在這片草地上。</li>
+</ol>
+<p class="tip">冬季 15:30 最後入場、16:30 關門，12/31 可能更早關，上午看完競技場就接著逛，不要拖到下午。</p>
+</article>
+
+<article class="site" id="capodanno">
+
+<h3>在羅馬跨年 <span class="it">Capodanno a Roma</span></h3>
+<h4>羅馬人怎麼過跨年</h4>
+<ol class="route">
+<li><b>跨年晚餐（cenone）</b>一定有扁豆配豬腳香腸（cotechino 或 zampone），扁豆的形狀像錢幣，象徵新年發財。</li>
+<li><b>穿紅色內衣</b>迎接新年，據說會帶來好運和愛情。</li>
+<li><b>過去羅馬人習慣把舊東西從窗戶丟出去</b>表示除舊布新，現在已經不准了，但很多人還是會說起這個習俗。</li>
+<li><b>市政府的免費演唱會</b>近年在馬克西穆斯競技場舉辦，晚上 9 點左右開始，午夜一起倒數。2026 年的節目在 12 月中旬才會公布。</li>
+</ol>
+<h4>給你們的提醒</h4>
+<ol class="route">
+<li><b>羅馬禁放鞭炮煙火</b>，市中心不一定有正式的煙火秀，不過街頭還是常有人私放，別靠近點火的人群。</li>
+<li><b>從特米尼一帶走到帝國廣場大道、競技場約 20 分鐘</b>，回程走大路。往年地鐵延長營運到凌晨，但有演唱會時 Colosseo、Circo Massimo 兩站晚上會關閉。</li>
+<li><b>在戶外站一兩個小時</b>，穿到最暖，暖暖包放口袋。</li>
+</ol>
+</article>
+</section>
+
+<section class="day" id="d0101" data-city="ro">
+<header class="dayhead">
+<p class="dlabel">第 8 天 · 1/1（五）元旦 · 羅馬 → 米蘭</p>
+<h2>睡飽，到卡比托利歐山看羅馬的起點</h2>
+<ol class="flow">
+<li>睡到自然醒；退房、請飯店寄放行李</li>
+<li><b>11:00</b> 起卡比托利歐博物館（往年元旦 11:00–20:00）</li>
+<li>下午回特米尼拿行李，買晚餐帶上車</li>
+<li><b>17:00–20:16</b> Italo 回米蘭（座位見車票）</li>
+</ol>
+<p class="note">元旦早上羅馬的地鐵公車往年 08:00 才發車，競技場、梵蒂岡、萬神殿都不開。卡比托利歐博物館是少數元旦會開的大博物館，往年元旦羅馬市立博物館免費入場，出發前看官網。</p>
+<details class="legs"><summary>怎麼移動（4 段）</summary><ol><li><b>飯店 → 卡比托利歐博物館</b><span class="how">公車 40、64、170 或 H　約 15 分</span><span class="det">威尼斯廣場（Piazza Venezia）下車，走 Cordonata 坡道上山；元旦公車 08:00 才發車</span></li><li><b>博物館 → 特米尼</b><span class="how">同一路公車　約 15 分</span><span class="det">回飯店拿行李，走到車站</span></li><li><b>羅馬特米尼 → 米蘭中央</b><span class="how">Italo　3 小時 16 分</span><span class="det">17:00–20:16（已買，座位見車票）</span></li><li><b>米蘭中央 → CP Hotels</b><span class="how">步行　數分鐘</span><span class="det">飯店在中央車站旁</span></li></ol></details>
+</header>
+
+<article class="site big" id="capitolini">
+<figure class="ph"><img src="img/ro_capitolini.jpg" alt="夜晚的卡比托利歐廣場"><figcaption>夜晚的卡比托利歐廣場<span class="cr">Jorge Royan，CC BY-SA 3.0，Wikimedia Commons</span></figcaption></figure>
+<h3>卡比托利歐博物館 <span class="it">Musei Capitolini</span></h3>
+<p class="lede">世界上最古老的公共博物館，位在羅馬七丘中最神聖的卡比托利歐山上，廣場由米開朗基羅設計。館裡有羅馬城的象徵《母狼》，還能從地下通道走到俯瞰古羅馬廣場的最佳觀景窗。</p>
+<dl class="info">
+<div><dt>開放</dt><dd>往年 1/1 是 11:00–20:00（最後入場前一小時）</dd></div>
+<div><dt>建議時間</dt><dd>2 小時</dd></div>
+</dl>
+<h4>歷史與故事</h4>
+<p>卡比托利歐山是古羅馬的宗教中心，山頂曾矗立著供奉朱比特的大神廟，凱旋的將軍遊行的終點就在這裡。英文的「Capitol」（如美國國會大廈）一詞就來自這座山。</p>
+<p>1471 年，教宗西斯篤四世（就是蓋西斯廷禮拜堂的那位）把一批古代青銅像「歸還給羅馬人民」，放在山上展示，這被視為世界上第一座公共博物館的誕生，比羅浮宮、大英博物館都早了快三百年。</p>
+<p>1536 年神聖羅馬皇帝查理五世要來訪，教宗保祿三世請米開朗基羅重新設計破舊的山頂廣場。他把廣場設計成梯形，讓兩側的宮殿微微向外張開，從階梯走上來時，空間會顯得比實際更開闊；地面是一個從中心向外放射的橢圓星形圖案。</p>
+<h4>必看與參觀路線</h4>
+<ol class="route">
+<li><b>走「階梯坡道」（Cordonata）上山。</b>米開朗基羅設計的寬緩坡道，頂端兩側站著卡斯托爾與波魯克斯兄弟和他們的馬。</li>
+<li><b>廣場中央的馬可・奧理略騎馬像。</b>外面這尊是複製品，原件在館內。古羅馬大量的皇帝銅像在中世紀都被熔掉了，這尊能倖存，是因為當時的人誤以為騎馬的是第一位基督徒皇帝君士坦丁。</li>
+<li><b>保守宮的庭院：君士坦丁巨像殘塊。</b>一顆約 2.5 公尺高的頭、一隻手指向天的手、一隻腳，原本是一尊約 12 公尺高的坐像。很適合拍照比大小。</li>
+<li><b>《卡比托利歐母狼》。</b>母狼哺育羅慕路斯與雷穆斯的青銅像，羅馬城的象徵。母狼長期被認為是古代作品，雙胞胎是 15 世紀才加上去的；近年的碳定年研究認為母狼本身可能是中世紀鑄造的，學界還在爭論。</li>
+<li><b>《拔刺的男孩》（Spinario）。</b>坐著低頭拔腳底刺的少年青銅像，自然的姿態在文藝復興時期被大量模仿。</li>
+<li><b>馬可・奧理略騎馬像原件</b>，放在一間玻璃屋頂的大廳裡，旁邊還有朱比特神廟巨大的地基遺跡。</li>
+<li><b>繪畫館</b>的卡拉瓦喬《算命師》和《施洗者聖約翰》。</li>
+<li><b>走地下通道到國家檔案館（Tabularium）。</b>連接兩座宮殿的地下通道途中，有一排面向古羅馬廣場的拱窗，整片廣場就在腳下展開，夕陽時分最美。昨天才在裡面走過，從這裡看會特別有感。</li>
+<li><b>新宮：《垂死的高盧人》。</b>一位受傷倒地的高盧戰士，脖子上戴著金屬項圈，低頭撐著身體，是古代表現「敗者尊嚴」最動人的雕像之一。</li>
+</ol>
+<p class="tip">博物館旁邊的白色巨大建築是維托里奧・艾曼紐二世紀念堂（又是米蘭那位國王），羅馬人戲稱它是「打字機」或「結婚蛋糕」。頂樓有觀景台（另外買票），元旦是否開放現場看。</p>
+</article>
+</section>
+
+<section class="day" id="d0102" data-city="mi">
+<header class="dayhead">
+<p class="dlabel">第 9 天 · 1/2（六）· 回家</p>
+<h2>Arrivederci, Italia</h2>
+<ol class="flow">
+<li><b>06:25 或 06:55</b> 中央車站搭 Malpensa Express（約 51 分）</li>
+<li>起飛前 3 小時到機場，出境也要過 EES 生物辨識</li>
+<li><b>11:00</b> BR96 → 1/3 06:10 抵達桃園</li>
+</ol>
+<p class="note">機場快線紙本票上車前要在月台機器打票；用 Trenord app 買的要在發車前啟用。退稅單記得在機場辦理。</p>
+<details class="legs"><summary>怎麼移動（2 段）</summary><ol><li><b>飯店 → 中央車站</b><span class="how">步行　數分鐘</span><span class="det">05:55 前出門</span></li><li><b>中央車站 → 馬爾彭薩 T1</b><span class="how">Malpensa Express　約 51 分</span><span class="det">06:25 或 06:55 發車，長榮在第一航廈（T1）下車</span></li></ol></details>
+</header>
+</section>
+<section class="extra" id="extra">
+<header class="dayhead">
+<p class="dlabel">附錄</p>
+<h2>吃什麼，和一點點義大利文</h2>
+</header>
+
+<article class="site">
+<h3>每座城市該吃的東西</h3>
+<h4>米蘭</h4>
+<ol class="route">
+<li><b>米蘭燉飯（Risotto alla milanese）</b>：用番紅花煮成金黃色，傳說是 16 世紀主教座堂彩繪玻璃工匠用番紅花染玻璃，順手加進婚宴的飯裡。</li>
+<li><b>米蘭炸肉排（Cotoletta alla milanese）</b>：帶骨小牛排裹麵包粉用奶油煎，又大又薄，米蘭人和維也納人至今還在爭誰先發明。</li>
+<li><b>燉牛膝（Ossobuco）</b>：常和燉飯一起上桌。</li>
+<li><b>聖誕麵包（Panettone）</b>：米蘭的聖誕節代表甜點，你們剛好在最對的季節，伴手禮首選。</li>
+<li><b>Aperitivo</b>：傍晚一杯 Spritz 或 Negroni Sbagliato 配小點心。</li>
+</ol>
+<h4>佛羅倫斯</h4>
+<ol class="route">
+<li><b>佛羅倫斯丁骨大牛排（Bistecca alla fiorentina）</b>：以公斤計價，只烤到三分熟，三個人點一份約 1–1.5 公斤剛好。</li>
+<li><b>牛肚包（Lampredotto）</b>：中央市場一樓老攤。</li>
+<li><b>托斯卡尼麵包湯（Ribollita）</b>：隔夜麵包、黑甘藍、豆子燉成的濃湯，冬天很暖。</li>
+<li><b>寬麵配野豬肉醬（Pappardelle al cinghiale）</b>。</li>
+<li><b>Cantucci 杏仁脆餅</b>沾甜酒 Vin Santo 當甜點。</li>
+</ol>
+<h4>羅馬</h4>
+<ol class="route">
+<li><b>四大經典麵</b>：Carbonara、Cacio e pepe、Amatriciana、Gricia（見 12/30 台伯河對岸區）。</li>
+<li><b>炸米球（Supplì）</b>：羅馬版的炸飯糰，中間包著起司。</li>
+<li><b>羅馬式披薩</b>：薄脆的圓披薩，或論重量切塊賣的方形披薩（pizza al taglio），很適合當午餐。</li>
+<li><b>Maritozzo</b>：奶油夾到滿出來的甜麵包，早餐配卡布奇諾。</li>
+<li><b>跨年夜的扁豆配豬腳香腸</b>：見 12/31。</li>
+</ol>
+<p class="tip">義大利人只在早上喝卡布奇諾，飯後點會被投以異樣眼光，飯後喝 espresso 就好。站在吧台喝比坐下便宜。帳單上的 coperto 是座位費，不用另外給小費。</p>
+</article>
+
+<article class="site">
+<h3>三座城市的交通票</h3>
+<ol class="route">
+<li><b>每人用自己的卡。</b>三座城市的地鐵閘門都能直接刷感應式信用卡或手機，但一張卡只算一個人，三個人要各刷各的。</li>
+<li><b>米蘭：刷卡進站，也要刷卡出站。</b>2026 年起紙本票全面停用。單程 €2.20，90 分鐘內地鐵、公車、電車都能轉乘。搭地鐵時進站、出站都要刷同一張卡，只刷一邊會被多扣錢。</li>
+<li><b>機場快線另外買票。</b>Malpensa Express 不能用地鐵票或刷地鐵閘門，單程 €15，在 Trenord app、官網或車站機器買；紙本票上車前在月台機器打票。</li>
+<li><b>佛羅倫斯：幾乎都走路。</b>只有去米開朗基羅廣場可能搭公車，車票在菸草店（Tabacchi）或 app 先買，上車要打票。</li>
+<li><b>比薩區間車</b>在新聖母車站的自動售票機或 Trenitalia app 買，不用劃位；紙本票上車前要在月台綠色機器打票，否則會被罰款。</li>
+<li><b>羅馬：BIT 單程 €1.50，100 分鐘有效。</b>時間內公車、電車不限次數，地鐵只能進站一次。直接刷卡（Tap&amp;Go）會自動用最划算的票價，同一張卡一天最多扣 €8.50。</li>
+<li><b>計程車</b>一律叫車或到排班站搭，不要搭路邊主動攬客的車。米蘭、羅馬都能用 FreeNow。</li>
+</ol>
+</article>
+
+<article class="site">
+<h3>實用義大利文</h3>
+<table class="phr stack">
+<thead><tr><th>中文</th><th>義大利文</th><th>念法</th></tr></thead>
+<tbody>
+<tr><td>早安／你好</td><td>Buongiorno</td><td>朋就諾</td></tr>
+<tr><td>晚安（傍晚後打招呼）</td><td>Buonasera</td><td>朋娜塞拉</td></tr>
+<tr><td>謝謝</td><td>Grazie</td><td>葛拉奇耶</td></tr>
+<tr><td>請／不客氣</td><td>Prego</td><td>普雷苟</td></tr>
+<tr><td>不好意思（借過）</td><td>Permesso / Scusi</td><td>佩梅索／斯庫西</td></tr>
+<tr><td>買單，謝謝</td><td>Il conto, per favore</td><td>伊爾 孔托 佩爾 法沃雷</td></tr>
+<tr><td>三個人</td><td>Siamo in tre</td><td>夕阿摩 因 特雷</td></tr>
+<tr><td>廁所在哪裡？</td><td>Dov'è il bagno?</td><td>都威 伊爾 巴紐</td></tr>
+<tr><td>好吃！</td><td>Buonissimo!</td><td>波尼西摩</td></tr>
+<tr><td>新年快樂</td><td>Buon anno!</td><td>朋 安諾</td></tr>
+<tr><td>聖誕快樂</td><td>Buon Natale!</td><td>朋 那它雷</td></tr>
+<tr><td>我們在度蜜月</td><td>Siamo in luna di miele</td><td>夕阿摩 因 盧娜 迪 米耶雷</td></tr>
+</tbody>
+</table>
+<p class="tip">緊急電話 112（警察、救護、消防通用）。訂位或點餐時說一句「Siamo in luna di miele」，有些餐廳會送上一杯 prosecco 或甜點祝賀。</p>
+</article>
+
+<article class="site credits" id="credits">
+<h3>照片來源</h3>
+<div id="credit-list"><p>本書照片來自維基共享資源（Wikimedia Commons），依各作者授權使用，作者與授權條款列於下方。</p><ul><li>從米開朗基羅廣場看佛羅倫斯的黃昏：<a href="https://commons.wikimedia.org/wiki/File:Vista_de_Florencia_desde_Piazzale_Michelangelo,_Italia,_2022-09-18,_DD_212-214_HDR.jpg">Diego Delso，CC BY-SA 4.0，Wikimedia Commons</a></li><li>米蘭主教座堂廣場的聖誕樹：<a href="https://commons.wikimedia.org/wiki/File:Albero_di_Natale_Milano_2021_(1).jpg">Andr€a，CC BY-SA 4.0，Wikimedia Commons</a></li><li>艾曼紐二世迴廊的玻璃圓頂：<a href="https://commons.wikimedia.org/wiki/File:Galleria_Vittorio_Emanuele_II_central_dome_long_exposure.jpg">Sdkb，CC BY-SA 4.0，Wikimedia Commons</a></li><li>布雷拉區的 Via Fiori Chiari：<a href="https://commons.wikimedia.org/wiki/File:Milano_-_via_Fiori_Chiari.jpg">FlavMi，CC BY-SA 3.0，Wikimedia Commons</a></li><li>主教座堂屋頂平台，在尖塔之間散步：<a href="https://commons.wikimedia.org/wiki/File:Terrazze_del_Duomo_di_Milano_(30521238480).jpg">Dimitris Kamaras from Athens, Greece，CC BY 2.0，Wikimedia Commons</a></li><li>斯卡拉歌劇院正面：<a href="https://commons.wikimedia.org/wiki/File:Milano_-_Teatro_alla_Scala_0187.jpg">Phyrexian，CC BY-SA 4.0，Wikimedia Commons</a></li><li>斯福爾扎城堡的菲拉雷特塔：<a href="https://commons.wikimedia.org/wiki/File:Filarete_Tower_(Torre_del_Filarete),_Castello_Sforzesco,_Milan.jpg">Julian Lupyan，CC0，Wikimedia Commons</a></li><li>大運河畔的步道：<a href="https://commons.wikimedia.org/wiki/File:Alzaia_Naviglio_grande,_Milan.jpg">Gerda Arendt，CC0，Wikimedia Commons</a></li><li>中央市場的鑄鐵柱頭與屋架：<a href="https://commons.wikimedia.org/wiki/File:Firenze,_mercato_centrale,_interno,_capitello_e_decorazione_in_ferro_01.jpg">Francesco Bini，CC BY-SA 4.0，Wikimedia Commons</a></li><li>布魯內萊斯基的紅磚圓頂：<a href="https://commons.wikimedia.org/wiki/File:Florence,_Italy,_Brunelleschi%27s_Dome_of_Florence_Cathedral.jpg">Vyacheslav Argenberg，CC BY 4.0，Wikimedia Commons</a></li><li>從感恩橋看老橋：<a href="https://commons.wikimedia.org/wiki/File:Ponte_Vecchio_from_Ponte_alle_Grazie.jpg">Ingo Mehling，CC BY-SA 4.0，Wikimedia Commons</a></li><li>奇蹟廣場上的斜塔與大教堂：<a href="https://commons.wikimedia.org/wiki/File:Piazza_dei_Miracoli_(Pisa)_2023.jpg">PaestumPaestum，CC BY 4.0，Wikimedia Commons</a></li><li>領主廣場：左為舊宮，右為傭兵涼廊：<a href="https://commons.wikimedia.org/wiki/File:Piazza_della_Signoria-Florence.jpg">Yair Haklai，CC BY-SA 4.0，Wikimedia Commons</a></li><li>聖十字聖殿正面：<a href="https://commons.wikimedia.org/wiki/File:Basilique_Santa_Croce_de_Florence_Italie.jpg">Noemieleroux，CC BY-SA 4.0，Wikimedia Commons</a></li><li>新聖器室：烏爾比諾公爵羅倫佐之墓：<a href="https://commons.wikimedia.org/wiki/File:The_Sagrestia_Nuova_at_the_Medici_Chapel_-_48169937026.jpg">George M. Groutas，CC BY 2.0，Wikimedia Commons</a></li><li>波提切利《維納斯的誕生》：<a href="https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg">Sandro Botticelli，Public domain，Wikimedia Commons</a></li><li>萬神殿的圓頂與圓洞：<a href="https://commons.wikimedia.org/wiki/File:Dome_Interior_of_the_Pantheon,_Rome.jpg">Julian Lupyan，CC0，Wikimedia Commons</a></li><li>貝尼尼的四河噴泉：<a href="https://commons.wikimedia.org/wiki/File:Fontana_dei_Quattro_Fiumi_(Roma,_Piazza_Navona).jpg">Ralf van Bühren，CC BY-SA 4.0，Wikimedia Commons</a></li><li>特雷維噴泉：<a href="https://commons.wikimedia.org/wiki/File:The_Trevi_Fountain,_Rome.jpg">Kurt Kaiser，CC0，Wikimedia Commons</a></li><li>西班牙階梯與破船噴泉：<a href="https://commons.wikimedia.org/wiki/File:Spanish_steps_Rome_Italy.jpg">2pi.pl，CC BY 3.0，Wikimedia Commons</a></li><li>米開朗基羅《創造亞當》，西斯廷禮拜堂天頂：<a href="https://commons.wikimedia.org/wiki/File:The_Creation_of_Adam_by_Michelangelo.JPG">Michelangelo，Public domain，Wikimedia Commons</a></li><li>聖天使堡與聖天使橋：<a href="https://commons.wikimedia.org/wiki/File:StAngelo_Bridge_Rome.jpg">AngMoKio，CC BY-SA 2.5，Wikimedia Commons</a></li><li>從廣場看聖彼得大教堂：<a href="https://commons.wikimedia.org/wiki/File:St._Peter%27s_Basilica_view_from_Saint_Peter%27s_Square,_Vatican_City,_Rome,_Italy.jpg">Mstyslav Chernov，CC BY-SA 3.0，Wikimedia Commons</a></li><li>台伯河對岸區的小巷：<a href="https://commons.wikimedia.org/wiki/File:Trastevere_streets,_Rome,_Italy.jpg">Alessandro Cossu，CC BY-SA 4.0，Wikimedia Commons</a></li><li>競技場：<a href="https://commons.wikimedia.org/wiki/File:Rome_Colosseum_exterior_panorama.jpg">Nicholas Hartmann，CC BY-SA 4.0，Wikimedia Commons</a></li><li>從卡比托利歐山俯瞰古羅馬廣場：<a href="https://commons.wikimedia.org/wiki/File:Forum_romanum_6k_(5760x2097).jpg">BeBo86，CC BY-SA 3.0，Wikimedia Commons</a></li><li>從帕拉提諾山望向古羅馬廣場：<a href="https://commons.wikimedia.org/wiki/File:RomaForoRomanoVedutaDaPalatino1.JPG">佚名，Public domain，Wikimedia Commons</a></li><li>夜晚的卡比托利歐廣場：<a href="https://commons.wikimedia.org/wiki/File:Piazza_del_Campidoglio,_Rome_-_2498.jpg">Jorge Royan，CC BY-SA 3.0，Wikimedia Commons</a></li></ul></div>
+</article>
+</section>
+
+<footer class="end"><p>Buon viaggio！祝蜜月愉快。</p><a href="#top">回到封面</a></footer>
+<a href="#top" id="totop" aria-label="回到頁首">↑<span>頁首</span></a>
+<script>{
+const b=document.getElementById('totop');
+const f=()=>b.classList.toggle('on',scrollY>700);
+addEventListener('scroll',f,{passive:true});f();
+b.addEventListener('click',e=>{e.preventDefault();scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});history.replaceState(null,'',' ')});
+}</script>
+</body>
+</html>
